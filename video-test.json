@@ -1,0 +1,624 @@
+[
+  {
+    "name": "0 WioSinema",
+    "internalName": "WioSinema",
+    "tur": "FILM",
+    "domain": "a.prectv70.lol",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "0 WioSpor",
+    "internalName": "WioSpor",
+    "tur": "LIVE",
+    "domain": "sltv-icon.cms-s.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "1 TurkishCineStream",
+    "internalName": "TurkishCineStream",
+    "tur": "FILM",
+    "domain": "playru.net",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "1 v10 Spor",
+    "internalName": "BirdirbirIPTV",
+    "tur": "LIVE",
+    "domain": "mahsunsports.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "ArdaSpor",
+    "internalName": "ArdaSpor",
+    "tur": "LIVE",
+    "domain": "mahsunsports.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "AslanTV",
+    "internalName": "AslanTV",
+    "tur": "LIVE",
+    "domain": "dlhd.st",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "AsyaWatch",
+    "internalName": "AsyaWatch",
+    "tur": "FILM",
+    "domain": "asyawatch.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "AtomSpor",
+    "internalName": "AtomSpor",
+    "tur": "LIVE",
+    "domain": "i.imgur.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "BasketballReplays",
+    "internalName": "BasketballReplays",
+    "tur": "FILM",
+    "domain": "dlhd.st",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "BasketballVideo",
+    "internalName": "BasketballVideo",
+    "tur": "FILM",
+    "domain": "dlhd.st",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "BelgeselX",
+    "internalName": "BelgeselX",
+    "tur": "FILM",
+    "domain": "disk.yandex.com.tr",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "BetmatikTV",
+    "internalName": "BetmatikTV",
+    "tur": "LIVE",
+    "domain": "crex.com",
+    "page": "https://crex.com/cricket-live-score/gg-vs-sw-14th-t20-international-league-t20-2026-match-updates-14S4",
+    "streams": [
+      {
+        "url": "https://crexmedia.akamaized.net/parth-videos/video_11307/thumbnail_11307_v496.jpeg&q;,&q;tid&q;:6,&q;tv&q;:&q;14S4&q;,&q;hu&q;:&q;https://in-mc-vod.fancode.com/vision/skillup-uploads/cms-media-rth/1796153247/hht_4021/index.m3u8&q;,&q;src&q;:1,&q;pn&q;:&q;ILT20",
+        "code": 403,
+        "ctype": "application/xml;",
+        "ok": false,
+        "head": "<?xml version='1.0' encoding='UTF-8'?><Error><Code>Signature"
+      }
+    ],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "BeyazElma",
+    "internalName": "BeyazElma",
+    "tur": "LIVE",
+    "domain": "dlhd.st",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "CanliTV",
+    "internalName": "CanliTV",
+    "tur": "LIVE",
+    "domain": null,
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "açık domain yok"
+  },
+  {
+    "name": "Catcast TV",
+    "internalName": "Catcast",
+    "tur": "LIVE",
+    "domain": "catcast.tv",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "Deokwave",
+    "internalName": "Deokwave",
+    "tur": "FILM",
+    "domain": "deokwave.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "DiziBol",
+    "internalName": "DiziBol",
+    "tur": "FILM",
+    "domain": "www.trdiziizle.tv",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "DiziBox",
+    "internalName": "DiziBox",
+    "tur": "FILM",
+    "domain": "www.dizibox.live",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "Dizilla",
+    "internalName": "Dizilla",
+    "tur": "FILM",
+    "domain": "videoplays.cfd",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "DiziMom",
+    "internalName": "DiziMom",
+    "tur": "FILM",
+    "domain": "www.teve2.com.tr",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "DiziRella",
+    "internalName": "DiziRella",
+    "tur": "FILM",
+    "domain": "filmizletv.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "DiziWatch",
+    "internalName": "DiziWatch",
+    "tur": "FILM",
+    "domain": "diziwatch.app",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "DomatesTV",
+    "internalName": "DomatesTV",
+    "tur": "LIVE",
+    "domain": "mahsunsports.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "FilmModu",
+    "internalName": "FilmModu",
+    "tur": "FILM",
+    "domain": "www.filmmodu.one",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "HDFilmDelisi",
+    "internalName": "HDFilmDelisi",
+    "tur": "FILM",
+    "domain": "hdfilmdelisi.one",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "HDFilmizleBest",
+    "internalName": "HDFilmizleBest",
+    "tur": "FILM",
+    "domain": "www.hdfilmizle.best",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "JestYayin",
+    "internalName": "JestYayin",
+    "tur": "LIVE",
+    "domain": "dlhd.st",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "JetFilmizle",
+    "internalName": "JetFilmizle",
+    "tur": "FILM",
+    "domain": "jetfilmizle.app",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "KoalaTV",
+    "internalName": "KoalaTV",
+    "tur": "LIVE",
+    "domain": "mahsunsports.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "Kool TV",
+    "internalName": "KoolTV",
+    "tur": "LIVE",
+    "domain": "kool.ws",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "KralSporHD",
+    "internalName": "KralSporHD",
+    "tur": "LIVE",
+    "domain": "i.imgur.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "KultFilmler",
+    "internalName": "KultFilmler",
+    "tur": "FILM",
+    "domain": "kultfilmler.net",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "LeoTV",
+    "internalName": "LeoTV",
+    "tur": "LIVE",
+    "domain": "leograndtv11.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "LiderFilmIzle",
+    "internalName": "LiderFilmIzle",
+    "tur": "FILM",
+    "domain": "filmizletv.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "LilitKoleksiyon",
+    "internalName": "LilitKoleksiyon",
+    "tur": "FILM",
+    "domain": "www.fullhdfilmizlesene.now",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "MahsunSports",
+    "internalName": "MahsunSports",
+    "tur": "LIVE",
+    "domain": "i.imgur.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "Mien TV",
+    "internalName": "VionTV",
+    "tur": "LIVE",
+    "domain": "crex.com",
+    "page": "https://crex.com/cricket-live-score/gg-vs-sw-14th-t20-international-league-t20-2026-match-updates-14S4",
+    "streams": [
+      {
+        "url": "https://crexmedia.akamaized.net/parth-videos/video_11307/thumbnail_11307_v496.jpeg&q;,&q;tid&q;:6,&q;tv&q;:&q;14S4&q;,&q;hu&q;:&q;https://in-mc-vod.fancode.com/vision/skillup-uploads/cms-media-rth/1796153247/hht_4021/index.m3u8&q;,&q;src&q;:1,&q;pn&q;:&q;ILT20",
+        "code": 403,
+        "ctype": "application/xml;",
+        "ok": false,
+        "head": "<?xml version='1.0' encoding='UTF-8'?><Error><Code>Signature"
+      }
+    ],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "NetVGold",
+    "internalName": "NetVGold",
+    "tur": "LIVE",
+    "domain": "dlhd.pk",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "NewTVLive",
+    "internalName": "NewTVLive",
+    "tur": "LIVE",
+    "domain": "dlhd.st",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "PapazSports",
+    "internalName": "PapazSports",
+    "tur": "LIVE",
+    "domain": "dlhd.pk",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "PatronHD",
+    "internalName": "PatronHD",
+    "tur": "LIVE",
+    "domain": "crex.com",
+    "page": "https://crex.com/cricket-live-score/gg-vs-sw-14th-t20-international-league-t20-2026-match-updates-14S4",
+    "streams": [
+      {
+        "url": "https://crexmedia.akamaized.net/parth-videos/video_11307/thumbnail_11307_v496.jpeg&q;,&q;tid&q;:6,&q;tv&q;:&q;14S4&q;,&q;hu&q;:&q;https://in-mc-vod.fancode.com/vision/skillup-uploads/cms-media-rth/1796153247/hht_4021/index.m3u8&q;,&q;src&q;:1,&q;pn&q;:&q;ILT20",
+        "code": 403,
+        "ctype": "application/xml;",
+        "ok": false,
+        "head": "<?xml version='1.0' encoding='UTF-8'?><Error><Code>Signature"
+      }
+    ],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "SelcukFlix",
+    "internalName": "SelcukFlix",
+    "tur": "FILM",
+    "domain": "selcukflix.app",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "SelcukSports",
+    "internalName": "SelcukSports",
+    "tur": "LIVE",
+    "domain": "crex.com",
+    "page": "https://crex.com/cricket-live-score/gg-vs-sw-14th-t20-international-league-t20-2026-match-updates-14S4",
+    "streams": [
+      {
+        "url": "https://crexmedia.akamaized.net/parth-videos/video_11307/thumbnail_11307_v496.jpeg&q;,&q;tid&q;:6,&q;tv&q;:&q;14S4&q;,&q;hu&q;:&q;https://in-mc-vod.fancode.com/vision/skillup-uploads/cms-media-rth/1796153247/hht_4021/index.m3u8&q;,&q;src&q;:1,&q;pn&q;:&q;ILT20",
+        "code": 403,
+        "ctype": "application/xml;",
+        "ok": false,
+        "head": "<?xml version='1.0' encoding='UTF-8'?><Error><Code>Signature"
+      }
+    ],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "SetFilmIzle",
+    "internalName": "SetFilmIzle",
+    "tur": "FILM",
+    "domain": "www.setfilmizle.ltd",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "SinemaTV",
+    "internalName": "SinemaTV",
+    "tur": "FILM",
+    "domain": "vk.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "SporTV",
+    "internalName": "SporTV",
+    "tur": "LIVE",
+    "domain": "nosignal1.antenaplay.ro",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "StbTV",
+    "internalName": "StbTV",
+    "tur": "LIVE",
+    "domain": "sltv-icon.cms-s.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "Streamed",
+    "internalName": "Streamed",
+    "tur": "LIVE",
+    "domain": "mahsunsports.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "Taraftarium24",
+    "internalName": "Taraftarium24",
+    "tur": "LIVE",
+    "domain": "i.imgur.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "TimStreams",
+    "internalName": "TimStreams",
+    "tur": "LIVE",
+    "domain": "mahsunsports.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "TrDiziIzle",
+    "internalName": "TrDiziIzle",
+    "tur": "FILM",
+    "domain": "filmizletv.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "TRGoals",
+    "internalName": "TRGoals",
+    "tur": "LIVE",
+    "domain": "dlhd.st",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "TvDiziler",
+    "internalName": "TvDiziler",
+    "tur": "FILM",
+    "domain": "abstream.to",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "vavooSpor",
+    "internalName": "vavooSpor",
+    "tur": "LIVE",
+    "domain": null,
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "açık domain yok"
+  },
+  {
+    "name": "WebDramaTurkey",
+    "internalName": "WebDramaTurkey",
+    "tur": "FILM",
+    "domain": "webdramaturkey2.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "WebteIzle",
+    "internalName": "WebteIzle",
+    "tur": "FILM",
+    "domain": "rubyvidhub.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "YabanciDizi",
+    "internalName": "YabanciDizi",
+    "tur": "FILM",
+    "domain": "ybncidizi.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "YesilCamTv",
+    "internalName": "YesilCamTv",
+    "tur": "FILM",
+    "domain": "yesilcamtv.com.tr",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  },
+  {
+    "name": "çiftd2m",
+    "internalName": "CiftD2M",
+    "tur": "LIVE",
+    "domain": "mahsunsports.com",
+    "page": null,
+    "streams": [],
+    "ok": false,
+    "not": "örnek sayfada oynatma linki bulunamadı"
+  }
+]

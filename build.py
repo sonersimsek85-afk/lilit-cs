@@ -13,7 +13,9 @@ SOURCES = [
     ("WioSpor", "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json", None),
     ("WioSinema", "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/repo.json", None),
     ("BTVault", "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json",
-     {"SporTV", "GolgeTV", "vavooSpor", "CanliTV"}),  # sadece spor/canlı, +18 hariç
+     {"SporTV", "GolgeTV", "vavooSpor", "CanliTV",
+      # 02.12: site erişimi + arama testi geçti (animecix.tv, dizigom.news, dizipod.com).
+      "AnimeciX", "DiziGom", "Dizipod"}),  # sadece spor/canlı + doğrulanmış TR dizi/anime, +18 hariç
     ("LilitKoleksiyon", "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/main/repo.json", None),
 ]
 
@@ -46,6 +48,8 @@ OLU_SITELER = {
     "hdfilmizlevip",
     "sezonlukdizi",
     "tlctr",
+    # 02.12 ölçümü: site login duvarına düşüyor (deokwave.com -> /login/), arama sonuç vermiyor.
+    "deokwave",
 }
 
 

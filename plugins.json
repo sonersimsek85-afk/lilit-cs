@@ -89,6 +89,26 @@
     "apiVersion": 1
   },
   {
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/AnimeciX.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "AnimeciX",
+    "internalName": "AnimeciX",
+    "authors": [
+      "BTcozum"
+    ],
+    "description": "AnimeciX - Animeleri kesfedebileceginiz paylasim platformu",
+    "fileSize": 30115,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
+    "language": "tr",
+    "tvTypes": [
+      "Anime"
+    ],
+    "iconUrl": "https://anm.cx/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-e71c15f2b7dffa5ca04c291083a5fc10f4d1aef6b931e557fe5322faeabc4c22"
+  },
+  {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/ArdaSpor.cs3?v=2944961cee66",
     "status": 3,
     "version": 12,
@@ -319,29 +339,6 @@
     "hash": "5a332e04a042d061baf516bc240e945cb3e93953653d95b48e5a557a317c9684"
   },
   {
-    "name": "Deokwave",
-    "internalName": "Deokwave",
-    "version": 13,
-    "description": "Deokwave · 4K Ultra HD anime sağlayıcısı",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/Deokwave.cs3?v=6accd7841331",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=deokwave.com&sz=128",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "language": "tr",
-    "status": 3,
-    "fileSize": 132083,
-    "fileHash": "sha256-6accd78413312f8fea00180b34296a2ecb0a8072e57ffe351a932cfae09840d6",
-    "apiVersion": 1,
-    "hash": "6accd78413312f8fea00180b34296a2ecb0a8072e57ffe351a932cfae09840d6"
-  },
-  {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/DiziBol.cs3?v=80d33a6d0d43",
     "status": 3,
     "version": 8,
@@ -388,6 +385,26 @@
     "hash": "cadb8a6abaa06517b21cd0ded9e7420466090beb42d037fd2566f79289585257"
   },
   {
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/DiziGom.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "DiziGom",
+    "internalName": "DiziGom",
+    "authors": [
+      "BTcozum"
+    ],
+    "description": "DiziGom - Yabanci dizi izle",
+    "fileSize": 25442,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
+    "language": "tr",
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dizigom.news&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-39d677260274829a42662035265c5c2c712420e110c3adfcca2a657196d21415"
+  },
+  {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/Dizilla.cs3?v=379b7a648abf",
     "status": 3,
     "version": 18,
@@ -431,6 +448,27 @@
     "apiVersion": 1,
     "fileHash": "sha256-0a9dda18b541163e905dfeab79af438db375df139d1b92659b07de3acfc18786",
     "hash": "0a9dda18b541163e905dfeab79af438db375df139d1b92659b07de3acfc18786"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/Dizipod.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "Dizipod",
+    "internalName": "Dizipod",
+    "authors": [
+      "BTcozum"
+    ],
+    "description": "Dizipod - Yabanci dizi ve film izle (Turkce altyazili)",
+    "fileSize": 20366,
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
+    "language": "tr",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dizipod.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-42b2af95cae159b246cd58b92c6a0bad9c639270611f43e97107b976567f7def"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/DiziRella.cs3?v=986928647db7",

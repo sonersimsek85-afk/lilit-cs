@@ -10,7 +10,7 @@
       "final": "https://4khdhub.one/?s=avatar",
       "hits": 37,
       "resulty": true,
-      "bytes": 36469
+      "bytes": 37282
     },
     "bulundu": true,
     "denenen": 108
@@ -26,16 +26,16 @@
     "tur": "FILM/DIZI",
     "arama": {
       "name": "1 TurkishCineStream",
-      "domain": "hdfilmdelisi.one",
+      "domain": "fullhdfilm.org",
       "path": "/?s={q}",
       "code": 200,
-      "final": "https://hdfilmdelisi1.com/?s=avatar",
-      "hits": 5,
+      "final": "https://fullhdfilm.org/?s=avatar",
+      "hits": 31,
       "resulty": true,
-      "bytes": 1085234
+      "bytes": 70903
     },
     "bulundu": true,
-    "denenen": 24
+    "denenen": 36
   },
   {
     "name": "1 v10 Spor",
@@ -66,7 +66,7 @@
       "final": "https://asyawatch.com/?s=avatar",
       "hits": 4,
       "resulty": true,
-      "bytes": 178685
+      "bytes": 174073
     },
     "bulundu": true,
     "denenen": 6
@@ -88,10 +88,10 @@
       "final": "https://basketballreplays.net/?s=avatar",
       "hits": 5,
       "resulty": true,
-      "bytes": 14656
+      "bytes": 14614
     },
     "bulundu": true,
-    "denenen": 66
+    "denenen": 72
   },
   {
     "name": "BasketballVideo",
@@ -104,10 +104,10 @@
       "final": "https://basketball-video.com/?s=avatar",
       "hits": 5,
       "resulty": true,
-      "bytes": 51689
+      "bytes": 51934
     },
     "bulundu": true,
-    "denenen": 54
+    "denenen": 60
   },
   {
     "name": "BelgeselX",
@@ -120,7 +120,7 @@
       "final": "https://belgeselx.com/?s=avatar",
       "hits": 15,
       "resulty": true,
-      "bytes": 125101
+      "bytes": 128697
     },
     "bulundu": true,
     "denenen": 12
@@ -150,26 +150,10 @@
     "bulundu": null
   },
   {
-    "name": "DDizi",
+    "name": "Deokwave",
     "tur": "FILM/DIZI",
     "arama": null,
     "bulundu": false,
-    "denenen": 6
-  },
-  {
-    "name": "Deokwave",
-    "tur": "FILM/DIZI",
-    "arama": {
-      "name": "Deokwave",
-      "domain": "deokwave.com",
-      "path": "/?s={q}",
-      "code": 200,
-      "final": "https://deokwave.com/?s=avatar",
-      "hits": 17,
-      "resulty": true,
-      "bytes": 420013
-    },
-    "bulundu": true,
     "denenen": 6
   },
   {
@@ -194,12 +178,12 @@
     "arama": {
       "name": "DiziBox",
       "domain": "www.dizibox.live",
-      "path": "/search?q={q}",
+      "path": "/search/{q}",
       "code": 200,
-      "final": "https://www.dizibox.live/search",
-      "hits": 9,
+      "final": "https://www.dizibox.live/search/avatar",
+      "hits": 206,
       "resulty": true,
-      "bytes": 794236
+      "bytes": 872021
     },
     "bulundu": true,
     "denenen": 6
@@ -209,16 +193,16 @@
     "tur": "FILM/DIZI",
     "arama": {
       "name": "Dizilla",
-      "domain": "dizilla.la",
-      "path": "/?s={q}",
+      "domain": "ddizipal.com",
+      "path": "/ara?q={q}",
       "code": 200,
-      "final": "https://dizilla.la/?s=avatar",
-      "hits": 9,
+      "final": "https://ddizipal.biz/ara?q=avatar",
+      "hits": 16,
       "resulty": true,
-      "bytes": 372764
+      "bytes": 192109
     },
     "bulundu": true,
-    "denenen": 18
+    "denenen": 24
   },
   {
     "name": "DiziMom",
@@ -228,7 +212,7 @@
       "domain": "ddizimom.icu",
       "path": "/ara?q={q}",
       "code": 200,
-      "final": "https://ddizimom.icu/ara?q=avatar",
+      "final": "https://ddizimom.biz/ara?q=avatar",
       "hits": 19,
       "resulty": true,
       "bytes": 184608
@@ -263,30 +247,16 @@
       "final": "https://diziwatch.app/?s=avatar",
       "hits": 5,
       "resulty": true,
-      "bytes": 244629
+      "bytes": 245641
     },
     "bulundu": true,
     "denenen": 6
-  },
-  {
-    "name": "Dmax",
-    "tur": "FILM/DIZI",
-    "arama": null,
-    "bulundu": false,
-    "denenen": 12
   },
   {
     "name": "DomatesTV",
     "tur": "LIVE",
     "arama": null,
     "bulundu": null
-  },
-  {
-    "name": "FilmMakinesi",
-    "tur": "FILM/DIZI",
-    "arama": null,
-    "bulundu": false,
-    "denenen": 0
   },
   {
     "name": "FilmModu",
@@ -305,13 +275,6 @@
     "denenen": 6
   },
   {
-    "name": "FullHDFilm",
-    "tur": "FILM/DIZI",
-    "arama": null,
-    "bulundu": false,
-    "denenen": 0
-  },
-  {
     "name": "HDFilmDelisi",
     "tur": "FILM/DIZI",
     "arama": {
@@ -322,7 +285,7 @@
       "final": "https://hdfilmdelisi1.com/?s=avatar",
       "hits": 5,
       "resulty": true,
-      "bytes": 1085234
+      "bytes": 1086401
     },
     "bulundu": true,
     "denenen": 6
@@ -338,23 +301,9 @@
       "final": "https://www.hdfilmizle.best/?s=avatar",
       "hits": 53,
       "resulty": true,
-      "bytes": 73758
+      "bytes": 74122
     },
     "bulundu": true,
-    "denenen": 6
-  },
-  {
-    "name": "HDFilmIzleInk",
-    "tur": "FILM/DIZI",
-    "arama": null,
-    "bulundu": false,
-    "denenen": 6
-  },
-  {
-    "name": "HDFilmIzleVip",
-    "tur": "FILM/DIZI",
-    "arama": null,
-    "bulundu": false,
     "denenen": 6
   },
   {
@@ -371,10 +320,10 @@
       "domain": "jetfilmizle.app",
       "path": "/search?q={q}",
       "code": 200,
-      "final": "https://jetfilmizle.app/arama?q=avatar",
+      "final": "https://jetfilmizle.eu/arama?q=avatar",
       "hits": 68,
       "resulty": true,
-      "bytes": 105152
+      "bytes": 104773
     },
     "bulundu": true,
     "denenen": 6
@@ -408,7 +357,7 @@
       "final": "https://kultfilmler.net/?s=avatar",
       "hits": 19,
       "resulty": true,
-      "bytes": 41668
+      "bytes": 41853
     },
     "bulundu": true,
     "denenen": 6
@@ -446,7 +395,7 @@
       "final": "https://vk.com/search?q=avatar",
       "hits": 18,
       "resulty": true,
-      "bytes": 291620
+      "bytes": 291561
     },
     "bulundu": true,
     "denenen": 30
@@ -488,34 +437,20 @@
     "bulundu": null
   },
   {
-    "name": "PowerSinema",
-    "tur": "FILM/DIZI",
-    "arama": null,
-    "bulundu": false,
-    "denenen": 0
-  },
-  {
-    "name": "RecTV",
-    "tur": "FILM/DIZI",
-    "arama": null,
-    "bulundu": false,
-    "denenen": 0
-  },
-  {
     "name": "SelcukFlix",
     "tur": "FILM/DIZI",
     "arama": {
       "name": "SelcukFlix",
-      "domain": "dizilla.la",
-      "path": "/?s={q}",
+      "domain": "ddizipal.com",
+      "path": "/ara?q={q}",
       "code": 200,
-      "final": "https://dizilla.la/?s=avatar",
-      "hits": 9,
+      "final": "https://ddizipal.biz/ara?q=avatar",
+      "hits": 16,
       "resulty": true,
-      "bytes": 373090
+      "bytes": 192109
     },
     "bulundu": true,
-    "denenen": 24
+    "denenen": 30
   },
   {
     "name": "SelcukSports",
@@ -540,13 +475,6 @@
     "denenen": 6
   },
   {
-    "name": "SezonlukDizi",
-    "tur": "FILM/DIZI",
-    "arama": null,
-    "bulundu": false,
-    "denenen": 6
-  },
-  {
     "name": "SinemaTV",
     "tur": "FILM/DIZI",
     "arama": {
@@ -557,7 +485,7 @@
       "final": "https://vk.com/search?q=avatar",
       "hits": 18,
       "resulty": true,
-      "bytes": 291620
+      "bytes": 292417
     },
     "bulundu": true,
     "denenen": 18
@@ -593,20 +521,6 @@
     "bulundu": null
   },
   {
-    "name": "Tlctr",
-    "tur": "FILM/DIZI",
-    "arama": null,
-    "bulundu": false,
-    "denenen": 6
-  },
-  {
-    "name": "TRanimaci",
-    "tur": "FILM/DIZI",
-    "arama": null,
-    "bulundu": false,
-    "denenen": 0
-  },
-  {
     "name": "TrDiziIzle",
     "tur": "FILM/DIZI",
     "arama": {
@@ -639,7 +553,7 @@
       "final": "https://4khdhub.one/?s=avatar",
       "hits": 37,
       "resulty": true,
-      "bytes": 36469
+      "bytes": 37282
     },
     "bulundu": true,
     "denenen": 102
@@ -661,7 +575,7 @@
       "final": "https://vk.com/search?q=avatar",
       "hits": 18,
       "resulty": true,
-      "bytes": 291621
+      "bytes": 292466
     },
     "bulundu": true,
     "denenen": 18
@@ -677,17 +591,10 @@
       "final": "https://nuvorel.top/?s=avatar",
       "hits": 2,
       "resulty": true,
-      "bytes": 92201
+      "bytes": 92354
     },
     "bulundu": true,
     "denenen": 6
-  },
-  {
-    "name": "Wfilmizle",
-    "tur": "FILM/DIZI",
-    "arama": null,
-    "bulundu": false,
-    "denenen": 0
   },
   {
     "name": "YabanciDizi",
@@ -700,7 +607,7 @@
       "final": "https://ybncidizi.com/?s=avatar",
       "hits": 5,
       "resulty": true,
-      "bytes": 214519
+      "bytes": 212971
     },
     "bulundu": true,
     "denenen": 6
