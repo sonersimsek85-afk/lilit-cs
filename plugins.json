@@ -360,30 +360,6 @@
     "hash": "80d33a6d0d4328d257388e82694888c4603b32a03f6cfd90c6a20fadee172654"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/DiziBox.cs3?v=cadb8a6abaa0",
-    "status": 3,
-    "version": 11,
-    "name": "DiziBox",
-    "internalName": "DiziBox",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "Dizi Box · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 122482,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizibox.live&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-cadb8a6abaa06517b21cd0ded9e7420466090beb42d037fd2566f79289585257",
-    "hash": "cadb8a6abaa06517b21cd0ded9e7420466090beb42d037fd2566f79289585257"
-  },
-  {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/DiziGom.cs3",
     "status": 1,
     "version": 3,

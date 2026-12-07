@@ -70,6 +70,9 @@ OLU_SITELER = {
     "hdfilmizleink",
     "hdfilmizlevip",
     "sezonlukdizi",
+    # 07.12.2026: DiziBox sitesi arama API'sini kaldırdı (/api/v1/search -> 301/Cloudflare 403),
+    # eklenti kuruluyor ama aramada hep 0 sonuç veriyor.
+    "dizibox",
     "tlctr",
     # 02.12 ölçümü: site login duvarına düşüyor (deokwave.com -> /login/), arama sonuç vermiyor.
     "deokwave",
