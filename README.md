@@ -2,26 +2,25 @@
 
 Türkçe spor, canlı TV, film ve dizi eklentilerini tek depoda toplar.
 
-## Depo adresi
+## Depo adresi (önerilen)
 ```
 https://raw.githubusercontent.com/sonersimsek85-afk/lilit-cs/main/repo.json
 ```
 
-Kısa kod (arkadaşlarına ver): **`!lilit`**
+Bu doğrudan GitHub adresi ana ve en güvenilir seçenektir.
 
-> CloudStream **4.9.0 ve üzeri** gerekir: `!` ile başlayan shortcode'lar py.md üzerinden çözülür
-> (4.8.0'da bu özellik yoktur). Eski sürümlerde aşağıdaki tam URL'yi kullanın.
+Kısa adres: **https://v.gd/lilit** (v.gd, hedef adresi gösterir; CloudStream için aşağıdaki doğrudan URL'yi kullanın).
 
 Yedek adresler:
 ```
-https://py.md/lilit
 https://cdn.jsdelivr.net/gh/sonersimsek85-afk/lilit-cs@main/repo.json
 ```
+Kısa adres ve CDN üçüncü taraf hizmetleridir; sorun olursa doğrudan GitHub adresini kullanın.
 
 ## Nasıl eklenir
-**Tek kelime (4.9.0+):** CloudStream → Ayarlar → Eklentiler → Depo ekle → "Depo URL'si veya kısa kod" alanına **`!lilit`** yaz → Depo ekle → depo kartından **İndir** → uygulamayı yeniden başlat.
+CloudStream → Ayarlar → Eklentiler → Depo ekle → "Depo URL'si veya kısa kod" alanına yukarıdaki tam adreslerden birini yapıştır → Depo ekle → depo kartından **İndir** → uygulamayı yeniden başlat.
 
-**Eski sürüm / yedek:** aynı yerde yukarıdaki tam adreslerden birini yapıştır.
+Doğrudan GitHub adresi, uygulama sürümünden bağımsız olarak kullanılabilir.
 
 ## İçerik
 - `build.py` kaynak depoların eklenti listelerini birleştirir (WioSpor + WioSinema + BTVault'tan

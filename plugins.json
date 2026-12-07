@@ -25,7 +25,7 @@
   {
     "name": "0 WioSpor",
     "internalName": "WioSpor",
-    "version": 59,
+    "version": 60,
     "description": "WioSpor · Tek eklenti ile tüm spor sağlayıcıları, canlı skorlar ve kanallar.",
     "authors": [
       "Wiojelt"
@@ -110,7 +110,7 @@
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/ArdaSpor.cs3?v=2944961cee66",
     "status": 3,
-    "version": 13,
+    "version": 12,
     "name": "ArdaSpor",
     "internalName": "ArdaSpor",
     "authors": [
@@ -172,7 +172,7 @@
   {
     "name": "AtomSpor",
     "internalName": "AtomSpor",
-    "version": 3,
+    "version": 2,
     "description": "AtomSporTV canlı spor kanalları ve maç yayınları",
     "authors": [
       "Wiojelt"
@@ -610,7 +610,7 @@
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/JestYayin.cs3?v=b42b08a9105f",
     "status": 3,
-    "version": 4,
+    "version": 3,
     "name": "JestYayin",
     "internalName": "JestYayin",
     "authors": [
@@ -803,7 +803,7 @@
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/MahsunSports.cs3?v=25e1f1d1f863",
     "status": 3,
-    "version": 10,
+    "version": 9,
     "name": "MahsunSports",
     "internalName": "MahsunSports",
     "authors": [
@@ -888,7 +888,7 @@
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/PapazSports.cs3?v=1c6e2b5b8aca",
     "status": 3,
-    "version": 2,
+    "version": 1,
     "name": "PapazSports",
     "internalName": "PapazSports",
     "authors": [
@@ -1076,7 +1076,7 @@
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/Taraftarium24.cs3?v=e56f19bb0def",
     "status": 3,
-    "version": 15,
+    "version": 14,
     "name": "Taraftarium24",
     "internalName": "Taraftarium24",
     "authors": [
@@ -1142,7 +1142,7 @@
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/TRGoals.cs3?v=b6fd54dc05d4",
     "status": 3,
-    "version": 4,
+    "version": 3,
     "name": "TRGoals",
     "internalName": "TRGoals",
     "authors": [
