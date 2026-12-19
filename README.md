@@ -18,11 +18,11 @@ https://cdn.jsdelivr.net/gh/sonersimsek85-afk/lilit-cs@main/repo.json
 ```
 
 ## İçerik (43 eklenti)
-- **16 film/dizi kaynağı:** AnimeciX, AsyaWatch, BelgeselX, DiziMag, Dizipod, HDFilmCehennemi2,
-  HDFilmDelisi, IzleAI, JetFilmizle, KultFilmler, RareFilmm, SelcukFlix, SezonlukDizi,
-  SetFilmIzle, SinemaTV, TvDiziler.
-- **27 spor/canlı kaynağı:** 0 WioSpor, ArdaSpor, AslanTV, AtomSpor, BasketballReplays,
-  BasketballVideo, BetmatikTV, CanliTV, Catcast TV, DaddyLive, DomatesTV, InatTV, JestYayin,
+- **17 film/dizi kaynağı:** AnimeciX, AsyaWatch, BelgeselX, DiziMag, Dizipod, FullHDFilmizlesene,
+  HDFilmCehennemi2, HDFilmDelisi, IzleAI, JetFilmizle, KultFilmler, RareFilmm, SelcukFlix,
+  SezonlukDizi, SetFilmIzle, SinemaTV, TvDiziler.
+- **26 spor/canlı kaynağı:** 0 WioSpor, ArdaSpor, AslanTV, AtomSpor, BasketballReplays,
+  BasketballVideo, BetmatikTV, CanliTV, Catcast TV, DaddyLive, DomatesTV, JestYayin,
   Kool TV, KralSporHD, MahsunSports, NetVGold, NewTVLive, Ntvs, PapazSports, PatronHD,
   SelcukSports, SporTV, Taraftarium24, TRGoals, vavooSpor, ZbahisTV.
 - **20.12.2026 tamir turu:** 19.12'de 0/10 kalan 18 kaynaktan 8'i güncel adresleriyle geri kazanıldı
@@ -30,8 +30,9 @@ https://cdn.jsdelivr.net/gh/sonersimsek85-afk/lilit-cs@main/repo.json
   PatronHD 10.cfd, SelcukSports xyz, TRGoals 184.top). Erişilemeyen 10 kaynağın
   (BeyazElma, 1 v10 Spor, çiftd2m, KoalaTV, LeoTV, Mien TV, RecTV, StbTV, Streamed, TimStreams)
   yerine aynı upstream repolardan doğrulanmış 10 yeni kaynak eklendi
-  (BelgeselX, DaddyLive, HDFilmDelisi, InatTV, Ntvs, SelcukFlix, SetFilmIzle, SinemaTV, TvDiziler, ZbahisTV).
-- Test sonucu: **43/43 geçti**; 36 kaynak 10/10, 7 kaynak kısmi (≥1/10). Rapor:
+  (BelgeselX, DaddyLive, FullHDFilmizlesene, HDFilmDelisi, Ntvs, SelcukFlix, SetFilmIzle, SinemaTV, TvDiziler, ZbahisTV).
+- Not: InatTV testi geçmesine rağmen upstream eklenti dosyası bozuk olduğu için kurulamadı; yerine FullHDFilmizlesene eklendi.
+- Test sonucu: **43/43 geçti**; 37 kaynak 10/10, 6 kaynak kısmi (≥1/10). Rapor:
   `/home/soner/OpenBot/Shared/sirket/saglayici-test-raporu.md`.
 - Eski LilitKoleksiyon paketi ve +18 sağlayıcılar hariçtir.
 - `build.py` listeyi birleştirir; GitHub Actions günde bir yeniler.

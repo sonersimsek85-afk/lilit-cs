@@ -1,6 +1,6 @@
 {
   "name": "Lilit",
-  "description": "Spor/canlı TV ve 10 yeni film/dizi kaynağı",
+  "description": "Spor/canlı TV ve film/dizi kaynakları (43 eklenti)",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-cs/main/plugins.json"
