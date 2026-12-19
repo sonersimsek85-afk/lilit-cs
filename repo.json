@@ -1,6 +1,6 @@
 {
   "name": "Lilit",
-  "description": "Tek depo — Türkçe spor, canlı TV, film ve dizi eklentileri (60 eklenti)",
+  "description": "Spor/canlı TV ve 10 yeni film/dizi kaynağı",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-cs/main/plugins.json"
