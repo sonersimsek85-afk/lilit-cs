@@ -1,6 +1,6 @@
 # Lilit — CloudStream deposu
 
-Spor/canlı TV eklentileri korunur; film/dizi tarafında 10 yeni kaynak bulunur.
+Spor/canlı TV ve film/dizi eklentileri; 20.12.2026 testinden geçen 43 kaynak.
 
 ## Depo adresi
 ```
@@ -17,14 +17,23 @@ https://py.md/lilit
 https://cdn.jsdelivr.net/gh/sonersimsek85-afk/lilit-cs@main/repo.json
 ```
 
-## İçerik (25 eklenti)
-- **10 film/dizi kaynağı:** AnimeciX, AsyaWatch, DiziMag, Dizipod, HDFilmCehennemi2,
-  IzleAI, JetFilmizle, KultFilmler, RareFilmm, SezonlukDizi.
-- **15 spor/canlı kaynağı:** 0 WioSpor, ArdaSpor, AslanTV, BasketballReplays,
-  BasketballVideo, BetmatikTV, CanliTV, Catcast TV, DomatesTV, JestYayin,
-  NetVGold, NewTVLive, SporTV, Taraftarium24, vavooSpor.
-- 19.12.2026 testinde 0/10 kalan 18 kaynak (`SINIFTA_KALANLAR`) listeden çıkarıldı.
-- Eski film/dizi kaynakları, eski LilitKoleksiyon paketi ve +18 sağlayıcılar hariçtir.
+## İçerik (43 eklenti)
+- **16 film/dizi kaynağı:** AnimeciX, AsyaWatch, BelgeselX, DiziMag, Dizipod, HDFilmCehennemi2,
+  HDFilmDelisi, IzleAI, JetFilmizle, KultFilmler, RareFilmm, SelcukFlix, SezonlukDizi,
+  SetFilmIzle, SinemaTV, TvDiziler.
+- **27 spor/canlı kaynağı:** 0 WioSpor, ArdaSpor, AslanTV, AtomSpor, BasketballReplays,
+  BasketballVideo, BetmatikTV, CanliTV, Catcast TV, DaddyLive, DomatesTV, InatTV, JestYayin,
+  Kool TV, KralSporHD, MahsunSports, NetVGold, NewTVLive, Ntvs, PapazSports, PatronHD,
+  SelcukSports, SporTV, Taraftarium24, TRGoals, vavooSpor, ZbahisTV.
+- **20.12.2026 tamir turu:** 19.12'de 0/10 kalan 18 kaynaktan 8'i güncel adresleriyle geri kazanıldı
+  (AtomSpor 523.top, Kool TV kool.ws, KralSporHD 9.xyz, MahsunSports 66.xyz, PapazSports 1039.pro,
+  PatronHD 10.cfd, SelcukSports xyz, TRGoals 184.top). Erişilemeyen 10 kaynağın
+  (BeyazElma, 1 v10 Spor, çiftd2m, KoalaTV, LeoTV, Mien TV, RecTV, StbTV, Streamed, TimStreams)
+  yerine aynı upstream repolardan doğrulanmış 10 yeni kaynak eklendi
+  (BelgeselX, DaddyLive, HDFilmDelisi, InatTV, Ntvs, SelcukFlix, SetFilmIzle, SinemaTV, TvDiziler, ZbahisTV).
+- Test sonucu: **43/43 geçti**; 36 kaynak 10/10, 7 kaynak kısmi (≥1/10). Rapor:
+  `/home/soner/OpenBot/Shared/sirket/saglayici-test-raporu.md`.
+- Eski LilitKoleksiyon paketi ve +18 sağlayıcılar hariçtir.
 - `build.py` listeyi birleştirir; GitHub Actions günde bir yeniler.
 
 ## Not

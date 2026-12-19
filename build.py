@@ -11,17 +11,20 @@ import urllib.request
 SOURCES = [
     # (etiket, repo.json adresi, dahil edilecek isimler | None = hepsi)
     ("WioSpor", "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json", None),
+    ("TurkSpor", "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/plugins.json",
+     {"ZbahisTV", "InatTV", "DaddyLive", "Ntvs"}),  # 20.12.2026: ölü kaynakların yerine doğrulanmış ekler
     ("BTVault", "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json",
      {"SporTV", "GolgeTV", "vavooSpor", "CanliTV"}),  # sadece spor/canlı
-    ("WioSinema", "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/repo.json", {"Catcast TV"}),
+    ("WioSinema", "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/repo.json",
+     {"Catcast TV", "BelgeselX", "HDFilmDelisi", "SelcukFlix", "SetFilmIzle", "SinemaTV", "TvDiziler"}),
     ("LilitKoleksiyon", "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/refs/heads/builds/plugins.json", None),
 ]
 
 # 19.12.2026 testinde 0/10 kalan sağlayıcılar (günlük birleştirmede geri eklenmesin).
 SINIFTA_KALANLAR = {
-    "1 v10 Spor", "AtomSpor", "BeyazElma", "KoalaTV", "Kool TV", "KralSporHD",
-    "LeoTV", "MahsunSports", "Mien TV", "PapazSports", "PatronHD", "RecTV",
-    "SelcukSports", "StbTV", "Streamed", "TimStreams", "TRGoals", "çiftd2m",
+    # 20.12.2026 yeniden test: hâlâ erişilemeyen 10 kaynak (8 kaynak güncel domainle geri kazanıldı).
+    "1 v10 Spor", "BeyazElma", "KoalaTV", "LeoTV", "Mien TV",
+    "RecTV", "StbTV", "Streamed", "TimStreams", "çiftd2m",
 }
 
 OUT = "plugins.json"
