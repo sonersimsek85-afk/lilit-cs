@@ -3,7 +3,7 @@
 
 Spor ve canlı TV eklentileri WioSpor/TurkSpor/BTVault'tan korunur; film/dizi tarafı
 LilitKoleksiyon'daki 10 yeni kaynak ve WioSinema'dan doğrulanmış ek kaynaklardan gelir.
-20.12.2026 tamir turunda 8 kaynak güncel domainle geri kazanıldı; 0/10 kalan 10 kaynak
+20.12.2026 tamir turunda 10 kaynak güncel domain/katalogla geri kazanıldı; erişilemeyen 8 kaynak
 (SINIFTA_KALANLAR) dışlanır. Eski LilitKoleksiyon paketi ve +18 sağlayıcılar hariçtir.
 """
 import json
@@ -23,9 +23,8 @@ SOURCES = [
 
 # 19.12.2026 testinde 0/10 kalan sağlayıcılar (günlük birleştirmede geri eklenmesin).
 SINIFTA_KALANLAR = {
-    # 20.12.2026 yeniden test: hâlâ erişilemeyen 10 kaynak (8 kaynak güncel domainle geri kazanıldı).
-    "1 v10 Spor", "BeyazElma", "KoalaTV", "LeoTV", "Mien TV",
-    "RecTV", "StbTV", "Streamed", "TimStreams", "çiftd2m",
+    # 20.12.2026 yeniden test: erişilemeyen 8 kaynak; 10 kaynak güncel domain/katalogla geri kazanıldı.
+    "BeyazElma", "KoalaTV", "LeoTV", "Mien TV", "RecTV", "StbTV", "Streamed", "TimStreams",
 }
 
 OUT = "plugins.json"
