@@ -13,8 +13,16 @@ SOURCES = [
     ("WioSpor", "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json", None),
     ("BTVault", "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json",
      {"SporTV", "GolgeTV", "vavooSpor", "CanliTV"}),  # sadece spor/canlı
+    ("WioSinema", "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/repo.json", {"Catcast TV"}),
     ("LilitKoleksiyon", "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/refs/heads/builds/plugins.json", None),
 ]
+
+# 19.12.2026 testinde 0/10 kalan sağlayıcılar (günlük birleştirmede geri eklenmesin).
+SINIFTA_KALANLAR = {
+    "1 v10 Spor", "AtomSpor", "BeyazElma", "KoalaTV", "Kool TV", "KralSporHD",
+    "LeoTV", "MahsunSports", "Mien TV", "PapazSports", "PatronHD", "RecTV",
+    "SelcukSports", "StbTV", "Streamed", "TimStreams", "TRGoals", "çiftd2m",
+}
 
 OUT = "plugins.json"
 
@@ -54,6 +62,8 @@ def main():
             if not name or not purl:
                 continue
             if allow is not None and name not in allow:
+                continue
+            if name in SINIFTA_KALANLAR or it.get("internalName") in SINIFTA_KALANLAR:
                 continue
             key = name.casefold()
             if key in seen_names or purl in seen_urls:

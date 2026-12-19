@@ -17,11 +17,13 @@ https://py.md/lilit
 https://cdn.jsdelivr.net/gh/sonersimsek85-afk/lilit-cs@main/repo.json
 ```
 
-## İçerik
-- **10 yeni film/dizi kaynağı** (LilitKoleksiyon deposu, ayrı eklentiler):
-  AnimeciX, AsyaWatch, DiziMag, Dizipod, HDFilmCehennemi2, IzleAI,
-  JetFilmizle, KultFilmler, RareFilmm, SezonlukDizi.
-- Spor/canlı TV eklentileri WioSpor ve BTVault spor/canlı listesinden korunur.
+## İçerik (25 eklenti)
+- **10 film/dizi kaynağı:** AnimeciX, AsyaWatch, DiziMag, Dizipod, HDFilmCehennemi2,
+  IzleAI, JetFilmizle, KultFilmler, RareFilmm, SezonlukDizi.
+- **15 spor/canlı kaynağı:** 0 WioSpor, ArdaSpor, AslanTV, BasketballReplays,
+  BasketballVideo, BetmatikTV, CanliTV, Catcast TV, DomatesTV, JestYayin,
+  NetVGold, NewTVLive, SporTV, Taraftarium24, vavooSpor.
+- 19.12.2026 testinde 0/10 kalan 18 kaynak (`SINIFTA_KALANLAR`) listeden çıkarıldı.
 - Eski film/dizi kaynakları, eski LilitKoleksiyon paketi ve +18 sağlayıcılar hariçtir.
 - `build.py` listeyi birleştirir; GitHub Actions günde bir yeniler.
 
