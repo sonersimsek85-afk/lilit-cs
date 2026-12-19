@@ -12,11 +12,11 @@ SOURCES = [
     # (etiket, repo.json adresi, dahil edilecek isimler | None = hepsi)
     ("WioSpor", "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json", None),
     ("TurkSpor", "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/plugins.json",
-     {"ZbahisTV", "InatTV", "DaddyLive", "Ntvs"}),  # 20.12.2026: ölü kaynakların yerine doğrulanmış ekler
+     {"ZbahisTV", "DaddyLive", "Ntvs"}),  # 20.12.2026: ölü kaynakların yerine doğrulanmış ekler
     ("BTVault", "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json",
      {"SporTV", "GolgeTV", "vavooSpor", "CanliTV"}),  # sadece spor/canlı
     ("WioSinema", "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/repo.json",
-     {"Catcast TV", "BelgeselX", "HDFilmDelisi", "SelcukFlix", "SetFilmIzle", "SinemaTV", "TvDiziler"}),
+     {"Catcast TV", "BelgeselX", "FullHDFilmizlesene", "HDFilmDelisi", "SelcukFlix", "SetFilmIzle", "SinemaTV", "TvDiziler"}),
     ("LilitKoleksiyon", "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/refs/heads/builds/plugins.json", None),
 ]
 
