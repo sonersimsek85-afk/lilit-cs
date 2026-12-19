@@ -33,7 +33,7 @@ https://cdn.jsdelivr.net/gh/sonersimsek85-afk/lilit-cs@main/repo.json
   (BelgeselX, DaddyLive, FullHDFilmizlesene, HDFilmDelisi, Ntvs, SelcukFlix, SetFilmIzle, SinemaTV, TvDiziler, ZbahisTV).
 - Not: InatTV testi geçmesine rağmen upstream eklenti dosyası bozuk olduğu için kurulamadı; yerine FullHDFilmizlesene eklendi.
   RecTV servisi a.prectv70.lol üzerinde canlı görünse de eklenti eski a.prectv71.lol adresine sabit olduğu için geri alınmadı.
-- Test sonucu: **45/45 geçti**; 35 kaynak 10/10, 10 kaynak kısmi (≥1/10). Rapor:
+- Test sonucu: **45/45 geçti**; 36 kaynak 10/10, 9 kaynak kısmi (≥1/10). Rapor:
   `/home/soner/OpenBot/Shared/sirket/saglayici-test-raporu.md`.
 - Eski LilitKoleksiyon paketi ve +18 sağlayıcılar hariçtir.
 - `build.py` listeyi birleştirir; GitHub Actions günde bir yeniler.
