@@ -7,6 +7,7 @@ LilitKoleksiyon'daki 20 kaynak ve WioSinema'dan doğrulanmış ek kaynaklardan g
 (SINIFTA_KALANLAR) dışlanır. Eski LilitKoleksiyon paketi ve +18 sağlayıcılar hariçtir.
 """
 import json
+import time
 import urllib.request
 
 SOURCES = [
@@ -18,7 +19,7 @@ SOURCES = [
      {"SporTV", "GolgeTV", "vavooSpor", "CanliTV"}),  # sadece spor/canlı
     ("WioSinema", "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/repo.json",
      {"Catcast TV", "BelgeselX", "FullHDFilmizlesene", "HDFilmDelisi", "SelcukFlix", "SetFilmIzle", "SinemaTV", "TvDiziler"}),
-    ("LilitKoleksiyon", "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/refs/heads/builds/plugins.json", None),
+    ("LilitKoleksiyon", "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/plugins.json", None),
 ]
 
 # 19.12.2026 testinde 0/10 kalan sağlayıcılar (günlük birleştirmede geri eklenmesin).
@@ -29,10 +30,51 @@ SINIFTA_KALANLAR = {
 
 OUT = "plugins.json"
 
+# Kaynaklarin CloudStream tur etiketleri (tvTypes) tek elden burada belirlenir.
+# Boylece upstream depolardaki yanlis/karisik etiketler ve gece birlestirmesi
+# duzeni bozamaz: anime siteleri Anime, film siteleri Movie, dizi siteleri
+# TvSeries, spor/canli yayin kaynaklari Live altinda gorunur.
+TV_TYPES = {
+    # Anime
+    "AniArsiv": ["Anime"], "AnimeciX": ["Anime"], "Animexe": ["Anime"],
+    "Animizu": ["Anime"], "Anizm": ["Anime"], "TurkceAnime": ["Anime"],
+    # Film
+    "DiziFilmIzle": ["Movie"], "Filmmodu": ["Movie"],
+    "FullHDFilmizlesene": ["Movie"], "RareFilmm": ["Movie"],
+    # Dizi
+    "AsyaWatch": ["TvSeries"], "Dizibox": ["TvSeries"],
+    "Dizilla": ["TvSeries"], "SezonlukDizi": ["TvSeries"],
+    # Film + dizi
+    "DiziMag": ["Movie", "TvSeries"], "Dizipod": ["Movie", "TvSeries"],
+    "Diziyo": ["Movie", "TvSeries"], "HDFilmCehennemi2": ["Movie", "TvSeries"],
+    "HDFilmDelisi": ["Movie", "TvSeries"], "IzleAI": ["Movie", "TvSeries"],
+    "JetFilmizle": ["Movie", "TvSeries"], "KultFilmler": ["Movie", "TvSeries"],
+    "SelcukFlix": ["Movie", "TvSeries"], "SetFilmIzle": ["Movie", "TvSeries"],
+    "TvDiziler": ["Movie", "TvSeries"],
+    "SinemaTV": ["Movie", "TvSeries", "Cartoon"],
+    # Belgesel
+    "BelgeselX": ["Documentary"],
+    # Spor / canli yayin
+    "WioSpor": ["Live"], "BirdirbirIPTV": ["Live"], "ArdaSpor": ["Live"],
+    "AslanTV": ["Live"], "AtomSpor": ["Live"], "BasketballReplays": ["Live"],
+    "BasketballVideo": ["Live"], "BetmatikTV": ["Live"], "CanliTV": ["Live"],
+    "Catcast": ["Live"], "DaddyLive": ["Live"], "DomatesTV": ["Live"],
+    "JestYayin": ["Live"], "KoolTV": ["Live"], "KralSporHD": ["Live"],
+    "MahsunSports": ["Live"], "NetVGold": ["Live"], "NewTVLive": ["Live"],
+    "Ntvs": ["Live"], "PapazSports": ["Live"], "PatronHD": ["Live"],
+    "SelcukSports": ["Live"], "SporTV": ["Live"], "Taraftarium24": ["Live"],
+    "TRGoals": ["Live"], "vavooSpor": ["Live"], "ZbahisTV": ["Live"],
+    "CiftD2M": ["Live"],
+}
+
 
 def fetch(url, timeout=30):
+    # raw.githubusercontent.com bazi dosyalari 5 dakika onbellekte tutabiliyor;
+    # benzersiz sorgu parametresi taze surumu almamizi saglar.
+    sep = "&" if "?" in url else "?"
+    fresh_url = f"{url}{sep}_={int(time.time())}"
     req = urllib.request.Request(
-        url,
+        fresh_url,
         headers={"User-Agent": "Mozilla/5.0", "Cache-Control": "no-cache"},
     )
     return json.load(urllib.request.urlopen(req, timeout=timeout))
@@ -73,6 +115,12 @@ def main():
                 continue
             seen_names.add(key)
             seen_urls.add(purl)
+            internal = it.get("internalName") or name
+            tv_types = TV_TYPES.get(internal) or TV_TYPES.get(name)
+            if tv_types is not None:
+                it["tvTypes"] = tv_types
+            else:
+                print(f"UYARI {label}: {name} icin tur eslemesi yok, upstream tvTypes korundu: {it.get('tvTypes')}")
             merged.append(it)
             added += 1
         stats[label] = added
