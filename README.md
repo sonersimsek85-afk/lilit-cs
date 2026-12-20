@@ -20,10 +20,10 @@ https://cdn.jsdelivr.net/gh/sonersimsek85-afk/lilit-cs@main/repo.json
 ## İçerik (55 eklenti)
 - **27 film/dizi/anime kaynağı:** AnimeciX, AsyaWatch, BelgeselX, DiziMag, Dizipod, FullHDFilmizlesene,
   HDFilmCehennemi2, HDFilmDelisi, IzleAI, JetFilmizle, KultFilmler, SelcukFlix,
-  SezonlukDizi, SetFilmIzle, SinemaTV, TvDiziler; **yeni 10:** AniArşiv, Animexe, Animizu, Anizm,
+  SezonlukDizi, SetFilmIzle, TvDiziler; **yeni 10:** AniArşiv, Animexe, Animizu, Anizm,
   Dizibox, DiziFilmİzle, Dizilla, Diziyo, Filmmodu, TürkçeAnime.
 - **28 spor/canlı kaynağı:** 0 WioSpor, 1 v10 Spor, ArdaSpor, AslanTV, AtomSpor, BasketballReplays,
-  BasketballVideo, BetmatikTV, CanliTV, Catcast TV, çiftd2m, DaddyLive, DomatesTV, JestYayin,
+  BetmatikTV, CanliTV, Catcast TV, çiftd2m, DaddyLive, DomatesTV, JestYayin,
   Kool TV, KralSporHD, MahsunSports, NetVGold, NewTVLive, Ntvs, PapazSports, PatronHD,
   SelcukSports, SporTV, Taraftarium24, TRGoals, vavooSpor, ZbahisTV.
 - **20.12.2026 tamir turu:** 19.12'de 0/10 kalan 18 kaynaktan 10'u güncel adres/katalogla geri kazanıldı
@@ -31,7 +31,7 @@ https://cdn.jsdelivr.net/gh/sonersimsek85-afk/lilit-cs@main/repo.json
   PapazSports 1039.pro, PatronHD 10.cfd, SelcukSports xyz, TRGoals 184.top). Erişilemeyen 8 kaynağın
   (BeyazElma, KoalaTV, LeoTV, Mien TV, RecTV, StbTV, Streamed, TimStreams)
   yerine aynı upstream repolardan doğrulanmış 10 yeni kaynak eklendi
-  (BelgeselX, DaddyLive, FullHDFilmizlesene, HDFilmDelisi, Ntvs, SelcukFlix, SetFilmIzle, SinemaTV, TvDiziler, ZbahisTV).
+  (BelgeselX, DaddyLive, FullHDFilmizlesene, HDFilmDelisi, Ntvs, SelcukFlix, SetFilmIzle, TvDiziler, ZbahisTV).
 - Not: InatTV testi geçmesine rağmen upstream eklenti dosyası bozuk olduğu için kurulamadı; yerine FullHDFilmizlesene eklendi.
   RecTV servisi a.prectv70.lol üzerinde canlı görünse de eklenti eski a.prectv71.lol adresine sabit olduğu için geri alınmadı.
 - Test sonucu: **45/45 geçti**; 36 kaynak 10/10, 9 kaynak kısmi (≥1/10). Rapor:
