@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Lilit CS repo — spor/canlı TV + film/dizi kaynakları (43 eklenti).
+"""Lilit CS repo — spor/canlı TV + film/dizi kaynakları (55 eklenti).
 
 Spor ve canlı TV eklentileri WioSpor/TurkSpor/BTVault'tan korunur; film/dizi tarafı
-LilitKoleksiyon'daki 10 yeni kaynak ve WioSinema'dan doğrulanmış ek kaynaklardan gelir.
+LilitKoleksiyon'daki 20 kaynak ve WioSinema'dan doğrulanmış ek kaynaklardan gelir.
 20.12.2026 tamir turunda 10 kaynak güncel domain/katalogla geri kazanıldı; erişilemeyen 8 kaynak
 (SINIFTA_KALANLAR) dışlanır. Eski LilitKoleksiyon paketi ve +18 sağlayıcılar hariçtir.
 """
