@@ -836,27 +836,6 @@
     "apiVersion": 1
   },
   {
-    "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/RareFilmm.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "RareFilmm",
-    "internalName": "RareFilmm",
-    "authors": [
-      "BTcozum",
-      "keyiflerolsun"
-    ],
-    "description": "The Cave of Forgotten Films",
-    "fileSize": 16049,
-    "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
-    "language": "en",
-    "tvTypes": [
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=rarefilmm.com&sz=%size%",
-    "apiVersion": 1,
-    "fileHash": "sha256-c2e3f986987452bd514d772f06fc7c66a95af865fe8a92e84c8a3a7be7ab0cd3"
-  },
-  {
     "internalName": "SelcukFlix",
     "name": "SelcukFlix",
     "version": 9,

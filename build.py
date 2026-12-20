@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lilit CS repo — spor/canlı TV + film/dizi kaynakları (55 eklenti).
+"""Lilit CS repo — spor/canlı TV + film/dizi kaynakları (54 eklenti).
 
 Spor ve canlı TV eklentileri WioSpor/TurkSpor/BTVault'tan korunur; film/dizi tarafı
 LilitKoleksiyon'daki 20 kaynak ve WioSinema'dan doğrulanmış ek kaynaklardan gelir.
@@ -22,6 +22,9 @@ SOURCES = [
     ("LilitKoleksiyon", "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/plugins.json", None),
 ]
 
+# 20.12.2026: Soner istegiyle Turkce disi film kaynagi RareFilmm cikarildi (gece birlestirmesinde geri gelmesin).
+REMOVED = {"RareFilmm"}
+
 # 19.12.2026 testinde 0/10 kalan sağlayıcılar (günlük birleştirmede geri eklenmesin).
 SINIFTA_KALANLAR = {
     # 20.12.2026 yeniden test: erişilemeyen 8 kaynak; 10 kaynak güncel domain/katalogla geri kazanıldı.
@@ -40,7 +43,7 @@ TV_TYPES = {
     "Animizu": ["Anime"], "Anizm": ["Anime"], "TurkceAnime": ["Anime"],
     # Film
     "DiziFilmIzle": ["Movie"], "Filmmodu": ["Movie"],
-    "FullHDFilmizlesene": ["Movie"], "RareFilmm": ["Movie"],
+    "FullHDFilmizlesene": ["Movie"],
     # Dizi
     "AsyaWatch": ["TvSeries"], "Dizibox": ["TvSeries"],
     "Dizilla": ["TvSeries"], "SezonlukDizi": ["TvSeries"],
@@ -107,6 +110,8 @@ def main():
             if not name or not purl:
                 continue
             if allow is not None and name not in allow:
+                continue
+            if name in REMOVED or it.get("internalName") in REMOVED:
                 continue
             if name in SINIFTA_KALANLAR or it.get("internalName") in SINIFTA_KALANLAR:
                 continue

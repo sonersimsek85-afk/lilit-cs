@@ -19,7 +19,7 @@ https://cdn.jsdelivr.net/gh/sonersimsek85-afk/lilit-cs@main/repo.json
 
 ## İçerik (55 eklenti)
 - **27 film/dizi/anime kaynağı:** AnimeciX, AsyaWatch, BelgeselX, DiziMag, Dizipod, FullHDFilmizlesene,
-  HDFilmCehennemi2, HDFilmDelisi, IzleAI, JetFilmizle, KultFilmler, RareFilmm, SelcukFlix,
+  HDFilmCehennemi2, HDFilmDelisi, IzleAI, JetFilmizle, KultFilmler, SelcukFlix,
   SezonlukDizi, SetFilmIzle, SinemaTV, TvDiziler; **yeni 10:** AniArşiv, Animexe, Animizu, Anizm,
   Dizibox, DiziFilmİzle, Dizilla, Diziyo, Filmmodu, TürkçeAnime.
 - **28 spor/canlı kaynağı:** 0 WioSpor, 1 v10 Spor, ArdaSpor, AslanTV, AtomSpor, BasketballReplays,
