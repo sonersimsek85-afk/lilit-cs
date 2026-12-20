@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lilit CS repo — spor/canlı TV + film/dizi kaynakları (51 eklenti).
+"""Lilit CS repo — spor/canlı TV + film/dizi kaynakları (52 eklenti).
 
 Spor ve canlı TV eklentileri WioSpor/TurkSpor/BTVault'tan korunur; film/dizi tarafı
 LilitKoleksiyon'daki 20 kaynak ve WioSinema'dan doğrulanmış ek kaynaklardan gelir.
@@ -39,7 +39,7 @@ OUT = "plugins.json"
 # TvSeries, spor/canli yayin kaynaklari Live altinda gorunur.
 TV_TYPES = {
     # Anime
-    "AniArsiv": ["Anime"], "AnimeciX": ["Anime"], "Animexe": ["Anime"],
+    "AniArsiv": ["Anime"], "AnimeciX": ["Anime"], "Anizium": ["Anime"], "Animexe": ["Anime"],
     "Animizu": ["Anime"], "Anizm": ["Anime"], "TurkceAnime": ["Anime"],
     # Film
     "DiziFilmIzle": ["Movie"], "Filmmodu": ["Movie"],
