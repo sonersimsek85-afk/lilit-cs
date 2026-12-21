@@ -417,8 +417,8 @@
     "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
     "language": "tr",
     "tvTypes": [
-      "TvSeries",
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizimag.onl&sz=%size%",
     "apiVersion": 1,
@@ -438,8 +438,8 @@
     "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
     "language": "tr",
     "tvTypes": [
-      "TvSeries",
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizipod.com&sz=%size%",
     "apiVersion": 1,
@@ -459,8 +459,8 @@
     "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
     "language": "tr",
     "tvTypes": [
-      "TvSeries",
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=diziyo.app&sz=%size%",
     "apiVersion": 1,
