@@ -121,26 +121,6 @@
     "fileHash": "sha256-16909c0a9720610f5f4802386186a39bd1f655409db45a7a783d0175795e078f"
   },
   {
-    "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/Anizium.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Anizium",
-    "internalName": "Anizium",
-    "authors": [
-      "BTcozum"
-    ],
-    "description": "Anizium - Türkçe dublaj ve altyazılı anime platformu (oynatma için Anizium üyeliği gerekir)",
-    "fileSize": 16748,
-    "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
-    "language": "tr",
-    "tvTypes": [
-      "Anime"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=anizium.co&sz=%size%",
-    "apiVersion": 1,
-    "fileHash": "sha256-0b8a67d173225467d358ec3a2747ae6722d23bddcb9f13ca6b13f2af0172ca9a"
-  },
-  {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/Anizm.cs3",
     "status": 1,
     "version": 9,
@@ -547,28 +527,6 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi2.biz&sz=%size%",
     "apiVersion": 1,
     "fileHash": "sha256-e9d9977388032822d2922acbbc870dc64e42388655355dbc4e0cf091c0d99147"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/HDFilmDelisi.cs3?v=87ca54d40dd8",
-    "status": 3,
-    "version": 7,
-    "name": "HDFilmDelisi",
-    "internalName": "HDFilmDelisi",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "H D Film Delisi · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 155629,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmdelisi.one&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-87ca54d40dd82417261f8b5f12d230165b35450acce039413858e0f20d3ff065",
-    "hash": "87ca54d40dd82417261f8b5f12d230165b35450acce039413858e0f20d3ff065"
   },
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/IzleAI.cs3",
