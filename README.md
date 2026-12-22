@@ -1,6 +1,6 @@
 # Lilit — CloudStream deposu
 
-Spor/canlı TV ve film/dizi eklentileri; 20.12.2026 testinden geçen 55 kaynak.
+Spor/canlı TV, film/dizi/anime ve platform kaynakları; 22.12.2026 gece denetiminden geçen **49 eklenti** (Platformlar eklentisi içinde 10 ayrı kaynak: Netflix, Exxen, Disney+, Prime Video, HBO Max, Apple TV+, TOD, Gain, Tabii, BluTV).
 
 ## Depo adresi
 ```
@@ -17,24 +17,23 @@ https://py.md/lilit
 https://cdn.jsdelivr.net/gh/sonersimsek85-afk/lilit-cs@main/repo.json
 ```
 
-## İçerik (55 eklenti)
-- **27 film/dizi/anime kaynağı:** AnimeciX, AsyaWatch, BelgeselX, DiziMag, Dizipod, FullHDFilmizlesene,
-  HDFilmCehennemi2, HDFilmDelisi, IzleAI, JetFilmizle, KultFilmler, SelcukFlix,
-  SezonlukDizi, SetFilmIzle, TvDiziler; **yeni 10:** AniArşiv, Animexe, Animizu, Anizm,
-  Dizibox, DiziFilmİzle, Dizilla, Diziyo, Filmmodu, TürkçeAnime.
-- **28 spor/canlı kaynağı:** 0 WioSpor, 1 v10 Spor, ArdaSpor, AslanTV, AtomSpor, BasketballReplays,
-  BetmatikTV, CanliTV, Catcast TV, çiftd2m, DaddyLive, DomatesTV, JestYayin,
+## İçerik
+
+- **Film/dizi/animeler (24 eklenti):** AniArşiv, AnimeciX, Animexe, Animizu, Anizm, TürkçeAnime;
+  AsyaWatch, BelgeselX, Dizibox, DiziFilmİzle, Dizilla, Dizipod, Diziyo, Filmmodu,
+  FullHDFilmizlesene, HDFilmCehennemi2, IzleAI, JetFilmizle, KultFilmler, SelcukFlix,
+  SetFilmIzle, SezonlukDizi, TvDiziler.
+- **Platformlar (1 eklenti, 10 kaynak):** Netflix, Exxen, Disney+, Prime Video, HBO Max,
+  Apple TV+, TOD, Gain, Tabii, BluTV. Kaynak adları yalnızca platform adıdır.
+- **Spor/canlı (25 eklenti):** WioSpor ("0 WioSpor"), 1 v10 Spor ("BirdirbirIPTV"), ArdaSpor,
+  AslanTV, AtomSpor, BetmatikTV, CanliTV, çiftd2m ("CiftD2M"), DaddyLive, DomatesTV, JestYayin,
   Kool TV, KralSporHD, MahsunSports, NetVGold, NewTVLive, Ntvs, PapazSports, PatronHD,
   SelcukSports, SporTV, Taraftarium24, TRGoals, vavooSpor, ZbahisTV.
-- **20.12.2026 tamir turu:** 19.12'de 0/10 kalan 18 kaynaktan 10'u güncel adres/katalogla geri kazanıldı
-  (1 v10 Spor, AtomSpor 523.top, çiftd2m katalog, Kool TV kool.ws, KralSporHD 9.xyz, MahsunSports 66.xyz,
-  PapazSports 1039.pro, PatronHD 10.cfd, SelcukSports xyz, TRGoals 184.top). Erişilemeyen 8 kaynağın
-  (BeyazElma, KoalaTV, LeoTV, Mien TV, RecTV, StbTV, Streamed, TimStreams)
-  yerine aynı upstream repolardan doğrulanmış 10 yeni kaynak eklendi
-  (BelgeselX, DaddyLive, FullHDFilmizlesene, HDFilmDelisi, Ntvs, SelcukFlix, SetFilmIzle, TvDiziler, ZbahisTV).
-- Not: InatTV testi geçmesine rağmen upstream eklenti dosyası bozuk olduğu için kurulamadı; yerine FullHDFilmizlesene eklendi.
-  RecTV servisi a.prectv70.lol üzerinde canlı görünse de eklenti eski a.prectv71.lol adresine sabit olduğu için geri alınmadı.
-- Test sonucu: **45/45 geçti**; 36 kaynak 10/10, 9 kaynak kısmi (≥1/10). Rapor:
+- **22.12.2026 gece:** DiziMag ve Catcast TV kaldırıldı; Pichive gate düzeltmeleri (Dizilla,
+  AsyaWatch, IzleAI), Animexe/TürkçeAnime/AnimeciX/AniArşiv/Animizu/Anizm düzeltmeleri,
+  film/dizi kart puanları ve arama API'leri düzeltildi. Ayrıntı:
+  `/home/soner/OpenBot/Shared/sirket/cs-standartlari.md`.
+- Test: günlük `saglayici-testi.py` + `yeni10-test.py`; raporlar
   `/home/soner/OpenBot/Shared/sirket/saglayici-test-raporu.md`.
 - Eski LilitKoleksiyon paketi ve +18 sağlayıcılar hariçtir.
 - `build.py` listeyi birleştirir; GitHub Actions günde bir yeniler.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lilit CS repo — spor/canlı TV + film/dizi kaynakları (50 eklenti).
+"""Lilit CS repo — spor/canlı TV + film/dizi/anime + abonelik platformları (49 eklenti).
 
 Spor ve canlı TV eklentileri WioSpor/TurkSpor/BTVault'tan korunur; film/dizi tarafı
 LilitKoleksiyon'daki 20 kaynak ve WioSinema'dan doğrulanmış ek kaynaklardan gelir.
@@ -18,12 +18,12 @@ SOURCES = [
     ("BTVault", "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json",
      {"SporTV", "GolgeTV", "vavooSpor", "CanliTV"}),  # sadece spor/canlı
     ("WioSinema", "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/repo.json",
-     {"Catcast TV", "BelgeselX", "FullHDFilmizlesene", "SelcukFlix", "SetFilmIzle", "TvDiziler"}),
+     {"BelgeselX", "FullHDFilmizlesene", "SelcukFlix", "SetFilmIzle", "TvDiziler"}),
     ("LilitKoleksiyon", "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/plugins.json", None),
 ]
 
 # 20.12.2026: Soner istegiyle Turkce disi film kaynagi RareFilmm cikarildi (gece birlestirmesinde geri gelmesin).
-REMOVED = {"RareFilmm", "SinemaTV", "BasketballReplays", "BasketballVideo", "Anizium", "HDFilmDelisi"}
+REMOVED = {"RareFilmm", "SinemaTV", "BasketballReplays", "BasketballVideo", "Anizium", "HDFilmDelisi", "DiziMag", "Catcast TV", "Catcast"}
 
 # 19.12.2026 testinde 0/10 kalan sağlayıcılar (günlük birleştirmede geri eklenmesin).
 SINIFTA_KALANLAR = {
@@ -42,18 +42,20 @@ TV_TYPES = {
     "AniArsiv": ["Anime"], "AnimeciX": ["Anime"], "Animexe": ["Anime"],
     "Animizu": ["Anime"], "Anizm": ["Anime"], "TurkceAnime": ["Anime"],
     # Film
-    "DiziFilmIzle": ["Movie"], "Filmmodu": ["Movie"],
+    "DiziFilmIzle": ["Movie", "TvSeries"], "Filmmodu": ["Movie"],
     "FullHDFilmizlesene": ["Movie"],
     # Dizi
     "AsyaWatch": ["TvSeries"], "Dizibox": ["TvSeries"],
     "Dizilla": ["TvSeries"], "SezonlukDizi": ["TvSeries"],
     # Film + dizi
-    "DiziMag": ["Movie", "TvSeries"], "Dizipod": ["Movie", "TvSeries"],
+    "Dizipod": ["Movie", "TvSeries"],
     "Diziyo": ["Movie", "TvSeries"], "HDFilmCehennemi2": ["Movie", "TvSeries"],
 "IzleAI": ["Movie", "TvSeries"],
     "JetFilmizle": ["Movie", "TvSeries"], "KultFilmler": ["Movie", "TvSeries"],
     "SelcukFlix": ["Movie", "TvSeries"], "SetFilmIzle": ["Movie", "TvSeries"],
     "TvDiziler": ["Movie", "TvSeries"],
+    # Abonelik platformlari (tek eklenti, 10 ayri kaynak adi)
+    "Platformlar": ["Movie", "TvSeries"],
     # Belgesel
     "BelgeselX": ["Documentary"],
     # Spor / canli yayin
