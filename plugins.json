@@ -43,14 +43,14 @@
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/AniArsiv.cs3",
     "status": 1,
-    "version": 13,
+    "version": 14,
     "name": "AniArsiv",
     "internalName": "AniArsiv",
     "authors": [
       "BTcozum"
     ],
     "description": "AniArsiv - Genis anime arsivi (Turkce altyazili)",
-    "fileSize": 20877,
+    "fileSize": 21245,
     "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
     "language": "tr",
     "tvTypes": [
@@ -58,19 +58,19 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=aniarsiv.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-e67ec9278c7e0ef310ce6144acda1e22e3cbda0b0376cbbf404bb5fe25cdd2c1"
+    "fileHash": "sha256-cc59fae3555d48d97779558b8c8710f71020fe2b554ccbc83848dc4a9ea100ea"
   },
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/AnimeciX.cs3",
     "status": 1,
-    "version": 3,
+    "version": 4,
     "name": "AnimeciX",
     "internalName": "AnimeciX",
     "authors": [
       "BTcozum"
     ],
     "description": "AnimeciX - Animeleri kesfedebileceginiz paylasim platformu",
-    "fileSize": 30122,
+    "fileSize": 32779,
     "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
     "language": "tr",
     "tvTypes": [
@@ -78,19 +78,19 @@
     ],
     "iconUrl": "https://anm.cx/favicon.ico",
     "apiVersion": 1,
-    "fileHash": "sha256-81aa20c9828e8805d57c0edfa148f0e44b47597402e6cf150b670fe2e8be5b14"
+    "fileHash": "sha256-32ba3be6e1c226f0c7f0fdd4d9ed21d3215339d94101979f9ebe28b4d2efd21b"
   },
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/Animexe.cs3",
     "status": 1,
-    "version": 8,
+    "version": 10,
     "name": "Animexe",
     "internalName": "Animexe",
     "authors": [
       "BTcozum"
     ],
     "description": "Animexe - Turkce altyazili ve dublaj anime izle",
-    "fileSize": 14370,
+    "fileSize": 15582,
     "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
     "language": "tr",
     "tvTypes": [
@@ -98,19 +98,19 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animexe.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-ef740bf37ca7ff43f3bd559ee0d6f8ecfcd07b541b84a4b12b76ade62e141407"
+    "fileHash": "sha256-5b3380f8cffc0832dfca07d9aec514759981a086622ec11f48b0e263a8038cae"
   },
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/Animizu.cs3",
     "status": 1,
-    "version": 8,
+    "version": 9,
     "name": "Animizu",
     "internalName": "Animizu",
     "authors": [
       "BTcozum"
     ],
     "description": "Animizu - Turkce altyazili anime izle",
-    "fileSize": 17540,
+    "fileSize": 17968,
     "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
     "language": "tr",
     "tvTypes": [
@@ -118,19 +118,19 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animizu.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-16909c0a9720610f5f4802386186a39bd1f655409db45a7a783d0175795e078f"
+    "fileHash": "sha256-d4fdd89dc28034909c1029d9c92f96202516b500bbd056156d4084063e6eb34b"
   },
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/Anizm.cs3",
     "status": 1,
-    "version": 9,
+    "version": 10,
     "name": "Anizm",
     "internalName": "Anizm",
     "authors": [
       "BTcozum"
     ],
     "description": "Anizm - Turkce altyazili ve dublaj anime izle",
-    "fileSize": 25306,
+    "fileSize": 25863,
     "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
     "language": "tr",
     "tvTypes": [
@@ -138,7 +138,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=anizm.com.tr&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-1f33056920f754d6e03af380f837409c407d0e944f137abee08c7b61feb70c6a"
+    "fileHash": "sha256-0f9ca34c963ae629076bdf1a930903f6b6a48d3c299151e3135e6ad525d97d0b"
   },
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/ArdaSpor.cs3?v=2944961cee66",
@@ -183,14 +183,14 @@
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/AsyaWatch.cs3",
     "status": 1,
-    "version": 5,
+    "version": 6,
     "name": "AsyaWatch",
     "internalName": "AsyaWatch",
     "authors": [
       "BTcozum"
     ],
     "description": "AsyaWatch - Asya dizileri ve filmleri",
-    "fileSize": 17506,
+    "fileSize": 18939,
     "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
     "language": "tr",
     "tvTypes": [
@@ -198,7 +198,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=asyawatch.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-e7063088117e1a09c33bbc7530f41d4fd39de935e084540e9b7e181a357f5fb1"
+    "fileHash": "sha256-3001dca24a7d2b5381cc9485eb521f3fbab6141f7caa6396275fae716c65b154"
   },
   {
     "name": "AtomSpor",
@@ -366,14 +366,14 @@
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/Dizilla.cs3",
     "status": 1,
-    "version": 8,
+    "version": 9,
     "name": "Dizilla",
     "internalName": "Dizilla",
     "authors": [
       "BTcozum"
     ],
     "description": "Dizilla - Yabanci dizi izle",
-    "fileSize": 22464,
+    "fileSize": 22495,
     "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
     "language": "tr",
     "tvTypes": [
@@ -381,7 +381,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizilla.la&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-b6a33c2893236f214739e036b72f6b73a011b7c915c2c18470360c252d86cb99"
+    "fileHash": "sha256-3f31fdcf10bec9197922703a00ffd18552ef8ebca68d72e8ce7a506e83af1af3"
   },
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/DiziMag.cs3",
@@ -531,7 +531,7 @@
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/IzleAI.cs3",
     "status": 1,
-    "version": 8,
+    "version": 9,
     "name": "IzleAI",
     "internalName": "IzleAI",
     "authors": [
@@ -539,7 +539,7 @@
       "keyiflerolsun"
     ],
     "description": "1080P yabancı film izle, Türkçe dublaj ve Türkçe altyazılı film seçenekleri ile Türkiye'nin en geniş film arşivi 720pizle Full hd film izle.",
-    "fileSize": 33056,
+    "fileSize": 34400,
     "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
     "language": "tr",
     "tvTypes": [
@@ -548,7 +548,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-94d07fc94653f9634d92cbd519de941c4123104f01fa4c06d2955eb4ae6cf61d"
+    "fileHash": "sha256-5ecff755e1404fe3b6437d01219b3358d2d3e489f8d543f0e37b8493204a2a07"
   },
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/JestYayin.cs3?v=b42b08a9105f",
@@ -633,14 +633,14 @@
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/KultFilmler.cs3",
     "status": 1,
-    "version": 4,
+    "version": 5,
     "name": "KultFilmler",
     "internalName": "KultFilmler",
     "authors": [
       "BTcozum"
     ],
     "description": "KultFilmler - Ozenle secilmis en iyi filmler",
-    "fileSize": 25467,
+    "fileSize": 25446,
     "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
     "language": "tr",
     "tvTypes": [
@@ -649,7 +649,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-10c1c6715ae923990a2360ca80e10a3c3462967ec7fdb353d232076a27fbcbe1"
+    "fileHash": "sha256-fce1a540103d886cc0dfe04ad8339cd0ab0aa5a37b7f816b267472d5ebe78808"
   },
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/MahsunSports.cs3?v=25e1f1d1f863",
@@ -918,14 +918,14 @@
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/TurkceAnime.cs3",
     "status": 1,
-    "version": 8,
+    "version": 9,
     "name": "TurkceAnime",
     "internalName": "TurkceAnime",
     "authors": [
       "BTcozum"
     ],
     "description": "TurkceAnime - Turkce anime izle",
-    "fileSize": 18170,
+    "fileSize": 18462,
     "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
     "language": "tr",
     "tvTypes": [
@@ -933,7 +933,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=turkceanime.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-00005a417c6f28a4d30a2f467afe397afc8aa85b65e9943a8f3a869e3942a884"
+    "fileHash": "sha256-3558cebf3b96b2c1b24f5591ecccaa3e6da504da06b5975fdb657a2fda9820e7"
   },
   {
     "internalName": "TvDiziler",
