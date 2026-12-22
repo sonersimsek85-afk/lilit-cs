@@ -2,7 +2,7 @@
   {
     "name": "0 WioSpor",
     "internalName": "WioSpor",
-    "version": 59,
+    "version": 64,
     "description": "WioSpor · Tek eklenti ile tüm spor sağlayıcıları, canlı skorlar ve kanallar.",
     "authors": [
       "Wiojelt"
@@ -18,7 +18,7 @@
     "fileSize": 846426,
     "fileHash": "sha256-e4302eff29c9dfceca56cfae059d296bfb078c6f71103fc34d5d8e29c15bc59c",
     "apiVersion": 1,
-    "hash": "fb6a4caa5b38bf5fede57b5a5cf60f8ff9ecf81aeede488d5094024ea8b6534e"
+    "hash": "e4302eff29c9dfceca56cfae059d296bfb078c6f71103fc34d5d8e29c15bc59c"
   },
   {
     "name": "1 v10 Spor",
@@ -29,7 +29,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/BirdirbirIPTV.cs3?v=a57408a2254d",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/BirdirbirIPTV.cs3?v=a57408a2254d_1797960952",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png",
     "tvTypes": [
       "Live"
@@ -38,7 +38,8 @@
     "status": 3,
     "fileSize": 238394,
     "fileHash": "sha256-a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58",
-    "apiVersion": 1
+    "apiVersion": 1,
+    "hash": "a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58"
   },
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/AniArsiv.cs3",
@@ -141,9 +142,9 @@
     "fileHash": "sha256-0f9ca34c963ae629076bdf1a930903f6b6a48d3c299151e3135e6ad525d97d0b"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/ArdaSpor.cs3?v=2944961cee66",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/ArdaSpor.cs3?v=2944961cee66_1797960952",
     "status": 3,
-    "version": 13,
+    "version": 12,
     "name": "ArdaSpor",
     "internalName": "ArdaSpor",
     "authors": [
@@ -158,7 +159,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/ArdaSpor.png",
     "apiVersion": 1,
-    "fileHash": "sha256-2944961cee6655da0dacfd17feb7dd52a0739e5fcba1367c03766bae0a1843de"
+    "fileHash": "sha256-2944961cee6655da0dacfd17feb7dd52a0739e5fcba1367c03766bae0a1843de",
+    "hash": "2944961cee6655da0dacfd17feb7dd52a0739e5fcba1367c03766bae0a1843de"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/AslanTV.cs3?v=3abc75e13cc7",
@@ -203,13 +205,13 @@
   {
     "name": "AtomSpor",
     "internalName": "AtomSpor",
-    "version": 3,
+    "version": 2,
     "description": "AtomSporTV canlı spor kanalları ve maç yayınları",
     "authors": [
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/AtomSpor.cs3?v=bd733112e552",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/AtomSpor.cs3?v=bd733112e552_1797960952",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/AtomSpor.png",
     "tvTypes": [
       "Live"
@@ -218,7 +220,8 @@
     "status": 3,
     "fileSize": 158179,
     "fileHash": "sha256-bd733112e5527ee491ce087b139624711e7e575f504233d91a41f2a6be1a8a26",
-    "apiVersion": 1
+    "apiVersion": 1,
+    "hash": "bd733112e5527ee491ce087b139624711e7e575f504233d91a41f2a6be1a8a26"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/BelgeselX.cs3?v=5a281f86ddd5",
@@ -242,7 +245,7 @@
     "hash": "5a281f86ddd532e4e352c7e1847ae0efbe5d8d90e27b104b093a6c49317dd3a1"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/BetmatikTV.cs3?v=ff17447c948b",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/BetmatikTV.cs3?v=ff17447c948b_1797960952",
     "status": 3,
     "version": 3,
     "name": "BetmatikTV",
@@ -259,7 +262,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BetmatikTV.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ff17447c948bcd73f6935236ff878d83d903d9b2958fba35284dc0997c0ae9ca"
+    "fileHash": "sha256-ff17447c948bcd73f6935236ff878d83d903d9b2958fba35284dc0997c0ae9ca",
+    "hash": "ff17447c948bcd73f6935236ff878d83d903d9b2958fba35284dc0997c0ae9ca"
   },
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/CanliTV.cs3",
@@ -427,7 +431,7 @@
     "fileHash": "sha256-7e2f624469a448d777a6c01203501959620e159709db21c5509c071becb53def"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/DomatesTV.cs3?v=a458f3331ff4",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/DomatesTV.cs3?v=a458f3331ff4_1797960952",
     "status": 3,
     "version": 6,
     "name": "DomatesTV",
@@ -444,7 +448,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/DomatesTV.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-a458f3331ff41fd1191a3ba07a5aaeabde10dc4b6aff953a8687abc2e1a0622c"
+    "fileHash": "sha256-a458f3331ff41fd1191a3ba07a5aaeabde10dc4b6aff953a8687abc2e1a0622c",
+    "hash": "a458f3331ff41fd1191a3ba07a5aaeabde10dc4b6aff953a8687abc2e1a0622c"
   },
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/Filmmodu.cs3",
@@ -531,9 +536,9 @@
     "fileHash": "sha256-7c785e5ba70cda63e8c7458a436e2c3a60e6e72e043c3f29bb5ea172ebebf592"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/JestYayin.cs3?v=b42b08a9105f",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/JestYayin.cs3?v=b42b08a9105f_1797960952",
     "status": 3,
-    "version": 4,
+    "version": 3,
     "name": "JestYayin",
     "internalName": "JestYayin",
     "authors": [
@@ -548,7 +553,8 @@
     ],
     "iconUrl": "https://www.jestyayin970.com/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b42b08a9105f61305057fa928f01f7eff94e95fba04fd4dbaba7a37d990aacfa"
+    "fileHash": "sha256-b42b08a9105f61305057fa928f01f7eff94e95fba04fd4dbaba7a37d990aacfa",
+    "hash": "b42b08a9105f61305057fa928f01f7eff94e95fba04fd4dbaba7a37d990aacfa"
   },
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/JetFilmizle.cs3",
@@ -576,7 +582,7 @@
     "internalName": "KoolTV",
     "name": "Kool TV",
     "version": 1,
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KoolTV.cs3?v=bf354d6dcbf4",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KoolTV.cs3?v=bf354d6dcbf4_1797960952",
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "fileHash": "sha256-bf354d6dcbf40c47e473f8987ac62503ec63fbc71fb0dda686fa4dc38fc766f7",
     "fileSize": 26410,
@@ -588,10 +594,11 @@
     ],
     "authors": [
       "Wiojelt"
-    ]
+    ],
+    "hash": "bf354d6dcbf40c47e473f8987ac62503ec63fbc71fb0dda686fa4dc38fc766f7"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KralSporHD.cs3?v=62c6cd0bd055",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KralSporHD.cs3?v=62c6cd0bd055_1797960952",
     "status": 3,
     "version": 5,
     "name": "KralSporHD",
@@ -608,7 +615,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/KralSporHD.png",
     "apiVersion": 1,
-    "fileHash": "sha256-62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29"
+    "fileHash": "sha256-62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29",
+    "hash": "62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29"
   },
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/KultFilmler.cs3",
@@ -632,9 +640,9 @@
     "fileHash": "sha256-c7cf60aaba2d2f9a4208ee50c050d3ffaf6478c316c152c7a01e4769f706cd6c"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/MahsunSports.cs3?v=25e1f1d1f863",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/MahsunSports.cs3?v=25e1f1d1f863_1797960952",
     "status": 3,
-    "version": 10,
+    "version": 9,
     "name": "MahsunSports",
     "internalName": "MahsunSports",
     "authors": [
@@ -649,10 +657,11 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MahsunSports.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-25e1f1d1f863015e5c530db2be18148158281e4663e845bc46eea7be0306ded6"
+    "fileHash": "sha256-25e1f1d1f863015e5c530db2be18148158281e4663e845bc46eea7be0306ded6",
+    "hash": "25e1f1d1f863015e5c530db2be18148158281e4663e845bc46eea7be0306ded6"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/NetVGold.cs3?v=c9c5ba8d9cae",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/NetVGold.cs3?v=c9c5ba8d9cae_1797960952",
     "status": 3,
     "version": 3,
     "name": "NetVGold",
@@ -669,12 +678,13 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/NetVGold.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c9c5ba8d9caedc95e76ac87f121001d2f6b7da9316bedfcd144204945ee9bb24"
+    "fileHash": "sha256-c9c5ba8d9caedc95e76ac87f121001d2f6b7da9316bedfcd144204945ee9bb24",
+    "hash": "c9c5ba8d9caedc95e76ac87f121001d2f6b7da9316bedfcd144204945ee9bb24"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/NewTVLive.cs3?v=14c87b0a0e42",
     "status": 3,
-    "version": 4,
+    "version": 5,
     "name": "NewTVLive",
     "internalName": "NewTVLive",
     "authors": [
@@ -690,8 +700,7 @@
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/newtvlive.png",
     "apiVersion": 1,
     "fileHash": "sha256-14c87b0a0e4208ad437a63f47661315f31ebe809c2d4f6fcf79519b392758390",
-    "filesize": 180632,
-    "hash": "8c6a381eb8c02bb98feab240f9fa40df467443a656d8537728ee061219112b82"
+    "hash": "14c87b0a0e4208ad437a63f47661315f31ebe809c2d4f6fcf79519b392758390"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/Ntvs.cs3?v=e102ed9fad9f",
@@ -714,9 +723,9 @@
     "fileHash": "sha256-e102ed9fad9f9c72df3051fb8bf01e678f161d91dde6b7213028be67575b1d13"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/PapazSports.cs3?v=1c6e2b5b8aca",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/PapazSports.cs3?v=1c6e2b5b8aca_1797960952",
     "status": 3,
-    "version": 2,
+    "version": 1,
     "name": "PapazSports",
     "internalName": "PapazSports",
     "authors": [
@@ -731,7 +740,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/PapazSports.png",
     "apiVersion": 1,
-    "fileHash": "sha256-1c6e2b5b8aca897fbe20b8e39636c1cb6d2cb155a02314a8efb5ab4aa82823d3"
+    "fileHash": "sha256-1c6e2b5b8aca897fbe20b8e39636c1cb6d2cb155a02314a8efb5ab4aa82823d3",
+    "hash": "1c6e2b5b8aca897fbe20b8e39636c1cb6d2cb155a02314a8efb5ab4aa82823d3"
   },
   {
     "name": "PatronHD",
@@ -742,7 +752,7 @@
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/PatronHD.cs3?v=ee04166393f2",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/PatronHD.cs3?v=ee04166393f2_1797960952",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/PatronHD.png",
     "tvTypes": [
       "Live"
@@ -751,19 +761,20 @@
     "status": 3,
     "fileSize": 219044,
     "fileHash": "sha256-ee04166393f2320c11ed8722d209ab4b7ba0a2f1a1b32fbc5ed08560824d49b3",
-    "apiVersion": 1
+    "apiVersion": 1,
+    "hash": "ee04166393f2320c11ed8722d209ab4b7ba0a2f1a1b32fbc5ed08560824d49b3"
   },
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/Platformlar.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "Platformlar",
     "internalName": "Platformlar",
     "authors": [
       "BTcozum"
     ],
-    "description": "Abonelik platformlari: Netflix, Exxen, Disney+, Prime Video, HBO Max, Apple TV+, TOD, Gain, Tabii, BluTV",
-    "fileSize": 17398,
+    "description": "Abonelik platformlari: Netflix, Exxen, Disney+, Prime Video, HBO Max, Apple TV+, TOD, Gain, Tabii, BluTV, Hulu",
+    "fileSize": 17499,
     "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
     "language": "tr",
     "tvTypes": [
@@ -772,7 +783,28 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizi91.life&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-be8d939f710b76324f0e7985d0d689c677505f344b0378dd5081f72f12dedfdc"
+    "fileHash": "sha256-55ec3fdfefce59c216d9b2379e9fb4caa916dca1f5f4253f05d0bfb1fd6aa4f3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/PuhuTV.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "PuhuTV",
+    "internalName": "PuhuTV",
+    "authors": [
+      "BTcozum"
+    ],
+    "description": "puhutv resmi katalog (dizi, film, orijinal) ve HLS oynatma",
+    "fileSize": 32193,
+    "repositoryUrl": "https://github.com/sonersimsek85-afk/lilit-koleksiyon",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=puhutv.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-b5ea6b89a87b96dd7272bccbc965e789f9fe0efb2590a8300c215af24ed1ed55"
   },
   {
     "internalName": "SelcukFlix",
@@ -795,7 +827,7 @@
     "hash": "82301d734fd7108c9de4e1d351804dcf44298c46ffcee63d7ff9cfde5f8100e7"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/SelcukSports.cs3?v=2c7813632c35",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/SelcukSports.cs3?v=2c7813632c35_1797960952",
     "status": 3,
     "version": 12,
     "name": "SelcukSports",
@@ -812,7 +844,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/SelcukSports.png",
     "apiVersion": 1,
-    "fileHash": "sha256-2c7813632c35dc645d652c03923124455b8acde7a8454cc922e65670b6ecf4b8"
+    "fileHash": "sha256-2c7813632c35dc645d652c03923124455b8acde7a8454cc922e65670b6ecf4b8",
+    "hash": "2c7813632c35dc645d652c03923124455b8acde7a8454cc922e65670b6ecf4b8"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/SetFilmIzle.cs3?v=d496ce77c2df",
@@ -877,9 +910,9 @@
     "fileHash": "sha256-c18a5b7cdc05e67eaaa312e6bbb63ba9ced6eb329f1554960b7b64b6184f999b"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/Taraftarium24.cs3?v=e56f19bb0def",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/Taraftarium24.cs3?v=e56f19bb0def_1797960952",
     "status": 3,
-    "version": 15,
+    "version": 14,
     "name": "Taraftarium24",
     "internalName": "Taraftarium24",
     "authors": [
@@ -894,12 +927,13 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Taraftarium24.png",
     "apiVersion": 1,
-    "fileHash": "sha256-e56f19bb0defe1e321e964a5b30fc72759c5351c169fdfc8d476ffca858c4d69"
+    "fileHash": "sha256-e56f19bb0defe1e321e964a5b30fc72759c5351c169fdfc8d476ffca858c4d69",
+    "hash": "e56f19bb0defe1e321e964a5b30fc72759c5351c169fdfc8d476ffca858c4d69"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/TRGoals.cs3?v=b6fd54dc05d4",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/TRGoals.cs3?v=b6fd54dc05d4_1797960952",
     "status": 3,
-    "version": 4,
+    "version": 3,
     "name": "TRGoals",
     "internalName": "TRGoals",
     "authors": [
@@ -914,7 +948,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/TRGoals.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b6fd54dc05d497e55c6476e00e7a594cdb69df610d2ba5c58e5ab378904c7dbd"
+    "fileHash": "sha256-b6fd54dc05d497e55c6476e00e7a594cdb69df610d2ba5c58e5ab378904c7dbd",
+    "hash": "b6fd54dc05d497e55c6476e00e7a594cdb69df610d2ba5c58e5ab378904c7dbd"
   },
   {
     "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/TurkceAnime.cs3",
@@ -1015,7 +1050,6 @@
     "fileSize": 181360,
     "fileHash": "sha256-b6896901f518629155cb285e3e4d2f5a48364439b433b537e9e13ea607a14ab8",
     "apiVersion": 1,
-    "hash": "b6896901f518629155cb285e3e4d2f5a48364439b433b537e9e13ea607a14ab8",
-    "filesize": 181360
+    "hash": "b6896901f518629155cb285e3e4d2f5a48364439b433b537e9e13ea607a14ab8"
   }
 ]

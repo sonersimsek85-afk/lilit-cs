@@ -29,6 +29,8 @@ REMOVED = {"RareFilmm", "SinemaTV", "BasketballReplays", "BasketballVideo", "Ani
 SINIFTA_KALANLAR = {
     # 20.12.2026 yeniden test: erişilemeyen 8 kaynak; 10 kaynak güncel domain/katalogla geri kazanıldı.
     "BeyazElma", "KoalaTV", "LeoTV", "Mien TV", "RecTV", "StbTV", "Streamed", "TimStreams",
+    # 22.12.2026: WioSpor upstream'e beta WioCanliTV ekledi; HTTP testi yok, test edilene kadar dahil edilmez.
+    "WioCanliTV",
 }
 
 OUT = "plugins.json"
@@ -54,8 +56,9 @@ TV_TYPES = {
     "JetFilmizle": ["Movie", "TvSeries"], "KultFilmler": ["Movie", "TvSeries"],
     "SelcukFlix": ["Movie", "TvSeries"], "SetFilmIzle": ["Movie", "TvSeries"],
     "TvDiziler": ["Movie", "TvSeries"],
-    # Abonelik platformlari (tek eklenti, 10 ayri kaynak adi)
+    # Abonelik platformlari (tek eklenti, 11 ayri kaynak adi) + PuhuTV resmi kaynak
     "Platformlar": ["Movie", "TvSeries"],
+    "PuhuTV": ["Movie", "TvSeries"],
     # Belgesel
     "BelgeselX": ["Documentary"],
     # Spor / canli yayin
