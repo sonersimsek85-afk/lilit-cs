@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lilit CS repo — spor/canlı TV + film/dizi/anime + abonelik platformları (49 eklenti).
+"""Lilit CS repo — spor/canlı TV + film/dizi/anime + abonelik platformları (50 eklenti).
 
 Spor ve canlı TV eklentileri WioSpor/TurkSpor/BTVault'tan korunur; film/dizi tarafı
 LilitKoleksiyon'daki 20 kaynak ve WioSinema'dan doğrulanmış ek kaynaklardan gelir.
@@ -18,12 +18,12 @@ SOURCES = [
     ("BTVault", "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json",
      {"SporTV", "GolgeTV", "vavooSpor", "CanliTV"}),  # sadece spor/canlı
     ("WioSinema", "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/repo.json",
-     {"BelgeselX", "FullHDFilmizlesene", "SelcukFlix", "SetFilmIzle", "TvDiziler"}),
+     {"Catcast TV", "BelgeselX", "FullHDFilmizlesene", "SelcukFlix", "SetFilmIzle", "TvDiziler"}),
     ("LilitKoleksiyon", "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/plugins.json", None),
 ]
 
 # 20.12.2026: Soner istegiyle Turkce disi film kaynagi RareFilmm cikarildi (gece birlestirmesinde geri gelmesin).
-REMOVED = {"RareFilmm", "SinemaTV", "BasketballReplays", "BasketballVideo", "Anizium", "HDFilmDelisi", "DiziMag", "Catcast TV", "Catcast"}
+REMOVED = {"RareFilmm", "SinemaTV", "BasketballReplays", "BasketballVideo", "Anizium", "HDFilmDelisi", "DiziMag"}
 
 # 19.12.2026 testinde 0/10 kalan sağlayıcılar (günlük birleştirmede geri eklenmesin).
 SINIFTA_KALANLAR = {

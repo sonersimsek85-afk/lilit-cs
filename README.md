@@ -1,6 +1,6 @@
 # Lilit — CloudStream deposu
 
-Spor/canlı TV, film/dizi/anime ve platform kaynakları; 22.12.2026 gece denetiminden geçen **49 eklenti** (Platformlar eklentisi içinde 10 ayrı kaynak: Netflix, Exxen, Disney+, Prime Video, HBO Max, Apple TV+, TOD, Gain, Tabii, BluTV).
+Spor/canlı TV, film/dizi/anime ve platform kaynakları; 22.12.2026 gece denetiminden geçen **50 eklenti** (Platformlar eklentisi içinde 10 ayrı kaynak: Netflix, Exxen, Disney+, Prime Video, HBO Max, Apple TV+, TOD, Gain, Tabii, BluTV).
 
 ## Depo adresi
 ```
@@ -25,8 +25,8 @@ https://cdn.jsdelivr.net/gh/sonersimsek85-afk/lilit-cs@main/repo.json
   SetFilmIzle, SezonlukDizi, TvDiziler.
 - **Platformlar (1 eklenti, 10 kaynak):** Netflix, Exxen, Disney+, Prime Video, HBO Max,
   Apple TV+, TOD, Gain, Tabii, BluTV. Kaynak adları yalnızca platform adıdır.
-- **Spor/canlı (25 eklenti):** WioSpor ("0 WioSpor"), 1 v10 Spor ("BirdirbirIPTV"), ArdaSpor,
-  AslanTV, AtomSpor, BetmatikTV, CanliTV, çiftd2m ("CiftD2M"), DaddyLive, DomatesTV, JestYayin,
+- **Spor/canlı (26 eklenti):** WioSpor ("0 WioSpor"), 1 v10 Spor ("BirdirbirIPTV"), ArdaSpor,
+  AslanTV, AtomSpor, BetmatikTV, CanliTV, Catcast TV, çiftd2m ("CiftD2M"), DaddyLive, DomatesTV, JestYayin,
   Kool TV, KralSporHD, MahsunSports, NetVGold, NewTVLive, Ntvs, PapazSports, PatronHD,
   SelcukSports, SporTV, Taraftarium24, TRGoals, vavooSpor, ZbahisTV.
 - **22.12.2026 gece:** DiziMag ve Catcast TV kaldırıldı; Pichive gate düzeltmeleri (Dizilla,
