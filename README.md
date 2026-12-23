@@ -7,15 +7,15 @@ Spor/canlı TV, film/dizi/anime ve platform kaynakları; 22.12.2026 gece denetim
 https://raw.githubusercontent.com/sonersimsek85-afk/lilit-cs/main/repo.json
 ```
 
-Kısa kod: **`!lilit`**
-
-> CloudStream **4.9.0 ve üzeri** gerekir: `!` ile başlayan shortcode'lar py.md üzerinden çözülür.
+Kısa adres: **`https://v.gd/lilit`** (repo.json'a yönlendirir)
 
 Yedek adresler:
 ```
-https://py.md/lilit
 https://cdn.jsdelivr.net/gh/sonersimsek85-afk/lilit-cs@main/repo.json
+cloudstreamrepo://raw.githubusercontent.com/sonersimsek85-afk/lilit-cs/main/repo.json
 ```
+
+> Not (23.12.2026): `!lilit` kısa kodu ve `https://py.md/lilit` çalışmıyor; py.md alan adı DNS'te artık yok (NXDOMAIN). CloudStream'de `!` ile başlayan kısa kodlar py.md'ye, düz kelimeler cutt.ly'ye gider; ikisi de bu depo için kullanılmaz. Tam adresi veya `https://v.gd/lilit` adresini yapıştırın.
 
 ## İçerik
 
