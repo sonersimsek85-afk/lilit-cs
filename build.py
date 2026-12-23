@@ -22,6 +22,23 @@ SOURCES = [
     ("LilitKoleksiyon", "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-koleksiyon/builds/plugins.json", None),
 ]
 
+# 23.12.2026: WioSpor listesinden otomatik denetimde cikan ama bizim testte gecen (Kool TV 8/10,
+# KralSporHD 10/10, TRGoals 10/10) spor eklentileri; upstream listesine geri gelirse mükerrer eklenmez.
+WIO_PINNED = [
+    {"internalName": "KoolTV", "name": "Kool TV", "version": 1,
+     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KoolTV.cs3?v=bf354d6dcbf4",
+     "repositoryUrl": "https://github.com/Wiojelt/WioSpor", "status": 1, "apiVersion": 1,
+     "language": "tr", "tvTypes": ["Live"], "authors": ["Wiojelt"]},
+    {"internalName": "KralSporHD", "name": "KralSporHD", "version": 5,
+     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KralSporHD.cs3?v=62c6cd0bd055",
+     "repositoryUrl": "https://github.com/Wiojelt/WioSpor", "status": 3, "apiVersion": 1,
+     "language": "tr", "tvTypes": ["Live"], "authors": ["Wiojelt"]},
+    {"internalName": "TRGoals", "name": "TRGoals", "version": 3,
+     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/TRGoals.cs3?v=b6fd54dc05d4",
+     "repositoryUrl": "https://github.com/Wiojelt/WioSpor", "status": 3, "apiVersion": 1,
+     "language": "tr", "tvTypes": ["Live"], "authors": ["Wiojelt"]},
+]
+
 # 20.12.2026: Soner istegiyle Turkce disi film kaynagi RareFilmm cikarildi (gece birlestirmesinde geri gelmesin).
 REMOVED = {"RareFilmm", "SinemaTV", "BasketballReplays", "BasketballVideo", "Anizium", "HDFilmDelisi", "DiziMag"}
 
@@ -102,6 +119,11 @@ def main():
     for label, url, allow in SOURCES:
         try:
             items = load_plugins(url)
+            if label == "WioSpor":
+                have = {(p.get("name") or "").casefold() for p in items}
+                for pin in WIO_PINNED:
+                    if pin["name"].casefold() not in have:
+                        items.append(pin)
         except Exception as exc:  # kaynak ölüyse diğerleri yine çalışsın
             print(f"UYARI {label}: {exc}")
             stats[label] = 0
