@@ -6,7 +6,9 @@ LilitKoleksiyon'daki 20 kaynak ve WioSinema'dan doğrulanmış ek kaynaklardan g
 20.12.2026 tamir turunda 10 kaynak güncel domain/katalogla geri kazanıldı; erişilemeyen 8 kaynak
 (SINIFTA_KALANLAR) dışlanır. Eski LilitKoleksiyon paketi ve +18 sağlayıcılar hariçtir.
 """
+import hashlib
 import json
+import os
 import time
 import urllib.request
 
@@ -155,6 +157,21 @@ def main():
             added += 1
         stats[label] = added
         print(f"{label}: {len(items)} kaynak -> {added} alındı")
+
+    # 24.12.2026: ArdaSpor upstream paketi eski domaini (ardaspor33.top -> ölü 39) gömüyordu;
+    # güncel site ardaspor48.top ile aynı uzunlukta dex yaması repoda duruyor, upstream ezmesin.
+    arda_path = "ArdaSpor.cs3"
+    if os.path.exists(arda_path):
+        with open(arda_path, "rb") as fh:
+            arda_bytes = fh.read()
+        arda_hash = hashlib.sha256(arda_bytes).hexdigest()
+        for it in merged:
+            if (it.get("internalName") or it.get("name")) == "ArdaSpor":
+                it["version"] = max(int(it.get("version") or 0) + 1, 13) if int(it.get("version") or 0) <= 12 else int(it.get("version") or 0)
+                it["url"] = f"https://raw.githubusercontent.com/sonersimsek85-afk/lilit-cs/main/{arda_path}?v={arda_hash[:12]}"
+                it["fileSize"] = len(arda_bytes)
+                it["fileHash"] = "sha256-" + arda_hash
+                it["hash"] = arda_hash
 
     merged.sort(key=lambda x: (x.get("name") or "").casefold())
     with open(OUT, "w", encoding="utf-8") as fh:

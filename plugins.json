@@ -142,16 +142,16 @@
     "fileHash": "sha256-0f9ca34c963ae629076bdf1a930903f6b6a48d3c299151e3135e6ad525d97d0b"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/ArdaSpor.cs3?v=2944961cee66_1797963246",
+    "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-cs/main/ArdaSpor.cs3?v=645bfa725004",
     "status": 3,
-    "version": 12,
+    "version": 13,
     "name": "ArdaSpor",
     "internalName": "ArdaSpor",
     "authors": [
       "Wiojelt"
     ],
     "description": "ğŸŸ¢ Kaynak: ArdaSpor Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
-    "fileSize": 182830,
+    "fileSize": 188573,
     "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
     "language": "tr",
     "tvTypes": [
@@ -159,8 +159,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/ArdaSpor.png",
     "apiVersion": 1,
-    "fileHash": "sha256-2944961cee6655da0dacfd17feb7dd52a0739e5fcba1367c03766bae0a1843de",
-    "hash": "2944961cee6655da0dacfd17feb7dd52a0739e5fcba1367c03766bae0a1843de"
+    "fileHash": "sha256-645bfa7250040dd24915615a2a1d6e168e8279fc5a860f4a298af6ae68c3089e",
+    "hash": "645bfa7250040dd24915615a2a1d6e168e8279fc5a860f4a298af6ae68c3089e"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/AslanTV.cs3?v=3abc75e13cc7",
