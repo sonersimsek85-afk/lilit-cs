@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lilit CS repo — spor/canlı TV + film/dizi/anime + abonelik platformları (46 eklenti).
+"""Lilit CS repo — spor/canlı TV + film/dizi/anime + abonelik platformları (41 eklenti).
 
 Spor ve canlı TV eklentileri WioSpor/TurkSpor/BTVault'tan korunur; film/dizi tarafı
 LilitKoleksiyon'daki 20 kaynak ve WioSinema'dan doğrulanmış ek kaynaklardan gelir.
@@ -52,6 +52,9 @@ SINIFTA_KALANLAR = {
     "WioCanliTV",
     # 27.12.2026 haftalık denetim: 0/10, alan adları bu ağdan TLS sıfırlama ile erişilemez (BTK/SNI engeli); yeni adaylar da 000.
     "AtomSpor", "JestYayin", "MahsunSports", "PapazSports", "SelcukSports",
+    # 27.12.2026 akşam: açık kalanlar kapatıldı — DomatesTV Firebase App Check istiyor (401 Missing appcheck token);
+    # NewTVLive/DaddyLive dembed Turnstile+PoW 403; TRGoals CDN Cloudflare 403; Ntvs cdnlive 453 / dlhd 403.
+    "DomatesTV", "NewTVLive", "DaddyLive", "TRGoals", "Ntvs",
 }
 
 OUT = "plugins.json"
