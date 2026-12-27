@@ -1,6 +1,6 @@
 # Lilit — CloudStream deposu
 
-Spor/canlı TV, film/dizi/anime ve platform kaynakları; 22.12.2026 gece denetiminden geçen **51 eklenti** (Platformlar eklentisi içinde 11 ayrı kaynak: Netflix, Exxen, Disney+, Prime Video, HBO Max, Apple TV+, TOD, Gain, Tabii, BluTV, Hulu; ayrıca PuhuTV resmi kaynağı).
+Spor/canlı TV, film/dizi/anime ve platform kaynakları; 27.12.2026 haftalık denetimden geçen **46 eklenti** (Platformlar eklentisi içinde 11 ayrı kaynak: Netflix, Exxen, Disney+, Prime Video, HBO Max, Apple TV+, TOD, Gain, Tabii, BluTV, Hulu; ayrıca PuhuTV resmi kaynağı).
 
 ## Depo adresi
 ```
@@ -19,20 +19,21 @@ cloudstreamrepo://raw.githubusercontent.com/sonersimsek85-afk/lilit-cs/main/repo
 
 ## İçerik
 
-- **Film/dizi/animeler (25 eklenti):** AniArşiv, AnimeciX, Animexe, Animizu, Anizm, TürkçeAnime;
+- **Film/dizi/animeler (24 eklenti):** AniArşiv, AnimeciX, Animexe, Animizu, Anizm, TürkçeAnime;
   AsyaWatch, BelgeselX, Dizibox, DiziFilmİzle, Dizilla, Dizipod, Diziyo, Filmmodu,
   FullHDFilmizlesene, HDFilmCehennemi2, IzleAI, JetFilmizle, KultFilmler, SelcukFlix,
   SetFilmIzle, SezonlukDizi, TvDiziler, PuhuTV (puhutv.com resmi API).
 - **Platformlar (1 eklenti, 11 kaynak):** Netflix, Exxen, Disney+, Prime Video, HBO Max,
   Apple TV+, TOD, Gain, Tabii, BluTV, Hulu. Kaynak adları yalnızca platform adıdır.
-- **Spor/canlı (26 eklenti):** WioSpor ("0 WioSpor"), 1 v10 Spor ("BirdirbirIPTV"), ArdaSpor,
-  AslanTV, AtomSpor, BetmatikTV, CanliTV, Catcast TV, çiftd2m ("CiftD2M"), DaddyLive, DomatesTV, JestYayin,
-  Kool TV, KralSporHD, MahsunSports, NetVGold, NewTVLive, Ntvs, PapazSports, PatronHD,
-  SelcukSports, SporTV, Taraftarium24, TRGoals, vavooSpor, ZbahisTV.
+- **Spor/canlı (21 eklenti):** WioSpor ("0 WioSpor"), 1 v10 Spor ("BirdirbirIPTV"), ArdaSpor,
+  AslanTV, BetmatikTV, CanliTV, Catcast TV, çiftd2m ("CiftD2M"), DaddyLive, DomatesTV,
+  Kool TV, KralSporHD, NetVGold, NewTVLive, Ntvs, PatronHD,
+  SporTV, Taraftarium24, TRGoals, vavooSpor, ZbahisTV.
 - **22.12.2026 gece:** DiziMag kaldırıldı, Catcast TV geri eklendi; PuhuTV resmi API kaynağı ve Hulu platformu eklendi; Pichive gate düzeltmeleri (Dizilla,
   AsyaWatch, IzleAI), Animexe/TürkçeAnime/AnimeciX/AniArşiv/Animizu/Anizm düzeltmeleri,
   film/dizi kart puanları ve arama API'leri düzeltildi. Ayrıntı:
   `/home/soner/OpenBot/Shared/sirket/cs-standartlari.md`.
+- **27.12.2026 haftalık:** Pichive NP_GATE yeni biçimi (sha256(gateN+secret+nonce+secret)[word] >>> shift) AsyaWatch 15, Dizilla 15, IzleAI 17'ye eklendi; 0/10 kalan 5 spor kaynağı (AtomSpor, JestYayin, MahsunSports, PapazSports, SelcukSports) erişilemediği için kaldırıldı.
 - Test: günlük `saglayici-testi.py` + `yeni10-test.py`; raporlar
   `/home/soner/OpenBot/Shared/sirket/saglayici-test-raporu.md`.
 - Eski LilitKoleksiyon paketi ve +18 sağlayıcılar hariçtir.

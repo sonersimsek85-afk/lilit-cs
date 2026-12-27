@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lilit CS repo — spor/canlı TV + film/dizi/anime + abonelik platformları (50 eklenti).
+"""Lilit CS repo — spor/canlı TV + film/dizi/anime + abonelik platformları (46 eklenti).
 
 Spor ve canlı TV eklentileri WioSpor/TurkSpor/BTVault'tan korunur; film/dizi tarafı
 LilitKoleksiyon'daki 20 kaynak ve WioSinema'dan doğrulanmış ek kaynaklardan gelir.
@@ -50,6 +50,8 @@ SINIFTA_KALANLAR = {
     "BeyazElma", "KoalaTV", "LeoTV", "Mien TV", "RecTV", "StbTV", "Streamed", "TimStreams",
     # 22.12.2026: WioSpor upstream'e beta WioCanliTV ekledi; HTTP testi yok, test edilene kadar dahil edilmez.
     "WioCanliTV",
+    # 27.12.2026 haftalık denetim: 0/10, alan adları bu ağdan TLS sıfırlama ile erişilemez (BTK/SNI engeli); yeni adaylar da 000.
+    "AtomSpor", "JestYayin", "MahsunSports", "PapazSports", "SelcukSports",
 }
 
 OUT = "plugins.json"
@@ -82,12 +84,9 @@ TV_TYPES = {
     "BelgeselX": ["Documentary"],
     # Spor / canli yayin
     "WioSpor": ["Live"], "BirdirbirIPTV": ["Live"], "ArdaSpor": ["Live"],
-    "AslanTV": ["Live"], "AtomSpor": ["Live"],     "BetmatikTV": ["Live"], "CanliTV": ["Live"],
-    "Catcast": ["Live"], "DaddyLive": ["Live"], "DomatesTV": ["Live"],
-    "JestYayin": ["Live"], "KoolTV": ["Live"], "KralSporHD": ["Live"],
-    "MahsunSports": ["Live"], "NetVGold": ["Live"], "NewTVLive": ["Live"],
-    "Ntvs": ["Live"], "PapazSports": ["Live"], "PatronHD": ["Live"],
-    "SelcukSports": ["Live"], "SporTV": ["Live"], "Taraftarium24": ["Live"],
+    "AslanTV": ["Live"],     "BetmatikTV": ["Live"], "CanliTV": ["Live"],
+    "Catcast": ["Live"], "DaddyLive": ["Live"], "DomatesTV": ["Live"], "KoolTV": ["Live"], "KralSporHD": ["Live"], "NetVGold": ["Live"], "NewTVLive": ["Live"],
+    "Ntvs": ["Live"], "PatronHD": ["Live"], "SporTV": ["Live"], "Taraftarium24": ["Live"],
     "TRGoals": ["Live"], "vavooSpor": ["Live"], "ZbahisTV": ["Live"],
     "CiftD2M": ["Live"],
 }
