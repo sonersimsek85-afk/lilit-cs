@@ -34,7 +34,7 @@ cloudstreamrepo://raw.githubusercontent.com/sonersimsek85-afk/lilit-cs/main/repo
   film/dizi kart puanları ve arama API'leri düzeltildi. Ayrıntı:
   `/home/soner/OpenBot/Shared/sirket/cs-standartlari.md`.
 - **27.12.2026 akşam:** Açık kalan 5 spor/canlı kaynağı çıkarıldı (DomatesTV Firebase App Check 401; NewTVLive ve DaddyLive dembed Turnstile/PoW 403; TRGoals CDN Cloudflare 403; Ntvs cdnlive 453/dlhd 403). Depo 46 → **41 eklenti**.
-- **01.01.2027:** DiziLife alan adı `dizi93.life` olarak güncellendi (Platformlar 4; 11 platformun tamamı açık, kartlar geliyor).
+- **01.01.2027:** DiziLife alan adı `dizi93.life` olarak güncellendi (Platformlar 4; 11 platformun tamamı açık, kartlar geliyor). ArdaSpor eklentisi `ardaspor50.top` adresine yamandı (test 10/10).
 - **27.12.2026 haftalık:** Pichive NP_GATE yeni biçimi (sha256(gateN+secret+nonce+secret)[word] >>> shift) AsyaWatch 15, Dizilla 15, IzleAI 17'ye eklendi; 0/10 kalan 5 spor kaynağı (AtomSpor, JestYayin, MahsunSports, PapazSports, SelcukSports) erişilemediği için kaldırıldı.
 - Test: günlük `saglayici-testi.py` + `yeni10-test.py`; raporlar
   `/home/soner/OpenBot/Shared/sirket/saglayici-test-raporu.md`.

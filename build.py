@@ -161,7 +161,7 @@ def main():
         print(f"{label}: {len(items)} kaynak -> {added} alındı")
 
     # 24.12.2026: ArdaSpor upstream paketi eski domaini (ardaspor33.top -> ölü 39) gömüyordu;
-    # güncel site ardaspor48.top ile aynı uzunlukta dex yaması repoda duruyor, upstream ezmesin.
+    # güncel site ardaspor50.top ile aynı uzunlukta dex yaması repoda duruyor, upstream ezmesin.
     arda_path = "ArdaSpor.cs3"
     if os.path.exists(arda_path):
         with open(arda_path, "rb") as fh:

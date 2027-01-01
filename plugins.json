@@ -142,7 +142,7 @@
     "fileHash": "sha256-0f9ca34c963ae629076bdf1a930903f6b6a48d3c299151e3135e6ad525d97d0b"
   },
   {
-    "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-cs/main/ArdaSpor.cs3?v=c897c6cde869",
+    "url": "https://raw.githubusercontent.com/sonersimsek85-afk/lilit-cs/main/ArdaSpor.cs3?v=280c779131e3",
     "status": 3,
     "version": 13,
     "name": "ArdaSpor",
@@ -159,8 +159,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/ArdaSpor.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c897c6cde869ecf5adb6e7515d9ecf9ed64e39aa8af7c803885f7c1e4f70452e",
-    "hash": "c897c6cde869ecf5adb6e7515d9ecf9ed64e39aa8af7c803885f7c1e4f70452e"
+    "fileHash": "sha256-280c779131e3ba49c00281657673a3fb3ce30b17ba64e0c307925d22ed41d7d0",
+    "hash": "280c779131e3ba49c00281657673a3fb3ce30b17ba64e0c307925d22ed41d7d0"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/AslanTV.cs3?v=3abc75e13cc7",
